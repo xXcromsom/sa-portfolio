@@ -1,8 +1,8 @@
 {
   "tolerance": 0.01,
-  "comparisons": 47,
+  "comparisons": 44,
   "counts": {
-    "match": 44,
+    "match": 41,
     "definition difference": 3,
     "extraction error": 0
   },
@@ -23,16 +23,6 @@
       "reference": "Yahoo",
       "ai": 15040,
       "ref": 15040.0,
-      "gap": 0.0,
-      "status": "match",
-      "note": ""
-    },
-    {
-      "ticker": "HINDUNILVR.NS",
-      "field": "Basic EPS",
-      "reference": "Yahoo",
-      "ai": 64.01,
-      "ref": 64.01,
       "gap": 0.0,
       "status": "match",
       "note": ""
@@ -173,16 +163,6 @@
       "reference": "Yahoo",
       "ai": 11479.42,
       "ref": 11479.42,
-      "gap": 0.0,
-      "status": "match",
-      "note": ""
-    },
-    {
-      "ticker": "SUNPHARMA.NS",
-      "field": "Basic EPS",
-      "reference": "Yahoo",
-      "ai": 47.8,
-      "ref": 47.8,
       "gap": 0.0,
       "status": "match",
       "note": ""
@@ -334,16 +314,6 @@
       "ai": 54207.7,
       "ref": 54207.7028,
       "gap": -5.165317579230874e-08,
-      "status": "match",
-      "note": ""
-    },
-    {
-      "ticker": "ICICIBANK.NS",
-      "field": "Basic EPS",
-      "reference": "Yahoo",
-      "ai": 75.89,
-      "ref": 75.89,
-      "gap": 0.0,
       "status": "match",
       "note": ""
     },
