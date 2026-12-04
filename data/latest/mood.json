@@ -17,11 +17,11 @@
         "calm": 10.4,
         "near_high": 70.93333333333334
       },
-      "excess_after_fear": 0.013664133875114498,
-      "excess_after_greed": -0.022248336668346323,
+      "excess_after_fear": 0.013664136284824522,
+      "excess_after_greed": -0.022248349069036825,
       "fear_days": 444,
       "greed_days": 183,
-      "p_nonoverlapping": 0.10892246884089125,
+      "p_nonoverlapping": 0.10892232891389085,
       "n_nonoverlapping": 109
     },
     "SUNPHARMA.NS": {
@@ -34,11 +34,11 @@
         "calm": 10.933333333333334,
         "near_high": 58.93333333333334
       },
-      "excess_after_fear": 0.011114731378422804,
-      "excess_after_greed": 0.0053472640085650575,
+      "excess_after_fear": 0.01111473267423566,
+      "excess_after_greed": 0.005347265853017088,
       "fear_days": 285,
       "greed_days": 512,
-      "p_nonoverlapping": 0.6360413934507122,
+      "p_nonoverlapping": 0.6360419281537785,
       "n_nonoverlapping": 109
     },
     "ICICIBANK.NS": {
@@ -51,17 +51,17 @@
         "calm": 0.4,
         "near_high": 66.26666666666667
       },
-      "excess_after_fear": 0.0039209285367247555,
-      "excess_after_greed": 0.001356806822070832,
+      "excess_after_fear": 0.003920932704063944,
+      "excess_after_greed": 0.0013568035253905182,
       "fear_days": 303,
       "greed_days": 310,
-      "p_nonoverlapping": 0.9337548095210948,
+      "p_nonoverlapping": 0.9337550790059738,
       "n_nonoverlapping": 109
     }
   },
   "vix": {
     "as_of": "2026-12-03",
-    "level": 15.3125,
+    "level": 15.3100004196167,
     "one_year_percentile": 0.632,
     "quintiles": [
       {
@@ -112,7 +112,7 @@
       "r": 0.18940440560343028,
       "p": 0.032252532093988664
     },
-    "same_day_correlation": -0.5533657698136067
+    "same_day_correlation": -0.5533650691928714
   },
   "vix_error": null,
   "tone": {
