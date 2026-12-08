@@ -17,11 +17,11 @@
         "calm": 10.133333333333333,
         "near_high": 83.6
       },
-      "excess_after_fear": 0.013664130712042505,
-      "excess_after_greed": -0.022248332390018576,
+      "excess_after_fear": 0.01366413027035726,
+      "excess_after_greed": -0.02224834281280387,
       "fear_days": 444,
       "greed_days": 183,
-      "p_nonoverlapping": 0.10892268288596724,
+      "p_nonoverlapping": 0.10892280131248844,
       "n_nonoverlapping": 109
     },
     "SUNPHARMA.NS": {
@@ -34,11 +34,11 @@
         "calm": 12.133333333333333,
         "near_high": 62.66666666666667
       },
-      "excess_after_fear": 0.011114729300801535,
-      "excess_after_greed": 0.005347270053125505,
+      "excess_after_fear": 0.011114730468766874,
+      "excess_after_greed": 0.00534727058906856,
       "fear_days": 285,
       "greed_days": 512,
-      "p_nonoverlapping": 0.6360415687623819,
+      "p_nonoverlapping": 0.6360412769920212,
       "n_nonoverlapping": 109
     },
     "ICICIBANK.NS": {
@@ -51,11 +51,11 @@
         "calm": 3.3333333333333335,
         "near_high": 72.13333333333334
       },
-      "excess_after_fear": 0.0039209300369515195,
-      "excess_after_greed": 0.0013568063025941458,
+      "excess_after_fear": 0.003920922437262977,
+      "excess_after_greed": 0.0013568131291333196,
       "fear_days": 303,
       "greed_days": 310,
-      "p_nonoverlapping": 0.9337550868416132,
+      "p_nonoverlapping": 0.9337531445613737,
       "n_nonoverlapping": 109
     }
   },
@@ -125,11 +125,11 @@
       "same_day_n": 249
     },
     "SUNPHARMA.NS": {
-      "next_r": 0.0767045436689047,
-      "next_p": 0.6003873286250864,
+      "next_r": 0.07670444409715932,
+      "next_p": 0.6003878030344751,
       "next_n": 49,
-      "same_day_r": 0.1512987768862855,
-      "same_day_p": 0.018520531847378372,
+      "same_day_r": 0.15129879573650035,
+      "same_day_p": 0.01852051705250896,
       "same_day_n": 242
     },
     "ICICIBANK.NS": {

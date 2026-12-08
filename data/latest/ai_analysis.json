@@ -233,10 +233,10 @@
   },
   "event_study": {
     "events": 72,
-    "mean_car_positive_surprise": 0.00984595461579828,
-    "mean_car_negative_surprise": -0.015625262656842366,
-    "slope_car_on_surprise": 0.14510199985765224,
-    "correlation": 0.4188436487297309,
+    "mean_car_positive_surprise": 0.009472176634769468,
+    "mean_car_negative_surprise": -0.015933557337100324,
+    "slope_car_on_surprise": 0.14544739981013707,
+    "correlation": 0.41855075830446153,
     "rows": [
       {
         "date": "2026-10-28",
@@ -305,21 +305,21 @@
         "date": "2024-07-23",
         "car": -0.00184,
         "raw_return": -0.00365,
-        "surprise_pct": 0.37,
+        "surprise_pct": 1.7,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2024-04-24",
         "car": -0.00884,
         "raw_return": -0.00475,
-        "surprise_pct": -3.0,
+        "surprise_pct": 3.27,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2024-01-19",
         "car": -0.06419,
         "raw_return": -0.0731,
-        "surprise_pct": -2.51,
+        "surprise_pct": -2.45,
         "ticker": "HINDUNILVR.NS"
       },
       {
@@ -333,7 +333,7 @@
         "date": "2023-07-20",
         "car": -0.02875,
         "raw_return": -0.02937,
-        "surprise_pct": -1.03,
+        "surprise_pct": -2.03,
         "ticker": "HINDUNILVR.NS"
       },
       {
@@ -814,8 +814,8 @@
           "growth": 0.1736
         }
       },
-      "analyst_target_mean": 1790.1951,
-      "analyst_target_upside": 0.08352206325284506,
+      "analyst_target_mean": 1792.878,
+      "analyst_target_upside": 0.0851458981876525,
       "analyst_target_range": [
         1650.0,
         2100.0

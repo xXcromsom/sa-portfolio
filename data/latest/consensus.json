@@ -14,7 +14,7 @@
       }
     },
     "price_targets": {
-      "current": 2227.9,
+      "current": 2253.3,
       "high": 2750.0,
       "low": 1800.0,
       "mean": 2239.5833,
@@ -77,21 +77,21 @@
       },
       {
         "date": "2024-07-23",
-        "estimate": 11.22,
-        "reported": 11.26,
-        "surprise_pct": 0.37
+        "estimate": 10.77,
+        "reported": 10.95,
+        "surprise_pct": 1.7
       },
       {
         "date": "2024-04-24",
-        "estimate": 10.61,
-        "reported": 10.29,
-        "surprise_pct": -3.0
+        "estimate": 10.3,
+        "reported": 10.64,
+        "surprise_pct": 3.27
       },
       {
         "date": "2024-01-19",
-        "estimate": 11.05,
-        "reported": 10.77,
-        "surprise_pct": -2.51
+        "estimate": 11.09,
+        "reported": 10.81,
+        "surprise_pct": -2.45
       },
       {
         "date": "2023-10-19",
@@ -101,9 +101,9 @@
       },
       {
         "date": "2023-07-20",
-        "estimate": 11.1,
-        "reported": 10.99,
-        "surprise_pct": -1.03
+        "estimate": 10.86,
+        "reported": 10.64,
+        "surprise_pct": -2.03
       },
       {
         "date": "2023-04-27",
@@ -182,7 +182,7 @@
       }
     },
     "price_targets": {
-      "current": 1915.0,
+      "current": 1920.0,
       "high": 2320.0,
       "low": 1770.0,
       "mean": 2108.606,
@@ -350,11 +350,11 @@
       }
     },
     "price_targets": {
-      "current": 1652.2,
+      "current": 1666.5,
       "high": 2100.0,
       "low": 1650.0,
-      "mean": 1790.1951,
-      "median": 1770.0
+      "mean": 1792.878,
+      "median": 1771.0
     },
     "surprises": [
       {
