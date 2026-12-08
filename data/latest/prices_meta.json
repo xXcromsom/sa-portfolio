@@ -1,9 +1,9 @@
 {
   "source": "Yahoo Finance via yfinance (auto_adjust=True)",
-  "fetched_at_utc": "2026-12-04T21:05:26+00:00",
+  "fetched_at_utc": "2026-12-08T02:26:48+00:00",
   "first_date": "2016-01-04",
-  "last_date": "2026-12-03",
-  "observations": 2690,
+  "last_date": "2026-12-07",
+  "observations": 2692,
   "dropped_incomplete_dates": [
     "2016-01-01",
     "2016-08-12",
@@ -11,8 +11,7 @@
     "2019-01-01",
     "2019-10-27",
     "2020-11-14",
-    "2026-01-15",
-    "2026-12-04"
+    "2026-01-15"
   ],
   "demerger_adjustments": [
     {

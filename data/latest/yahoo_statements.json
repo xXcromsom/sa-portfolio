@@ -9,7 +9,6 @@
       "Net Income From Continuing Operation Net Minority Interest": 10633.0,
       "Reconciled Depreciation": 1436.0,
       "Reconciled Cost Of Revenue": 32836.0,
-      "EBITDA": 15658.0,
       "EBIT": 14222.0,
       "Net Interest Income": 136.0,
       "Interest Expense": 410.0,
@@ -45,7 +44,6 @@
       "General And Administrative Expense": 5.0,
       "Gross Profit": 30927.0,
       "Cost Of Revenue": 32836.0,
-      "Total Revenue": 63763.0,
       "Operating Revenue": 63763.0
     },
     "balance_sheet": {
@@ -188,7 +186,6 @@
       "Net Income From Continuing Operation Net Minority Interest": 11479.42,
       "Reconciled Depreciation": 2937.85,
       "Reconciled Cost Of Revenue": 13173.14,
-      "EBITDA": 18395.64,
       "EBIT": 15457.79,
       "Net Interest Income": 576.09,
       "Interest Expense": 338.91,
@@ -226,7 +223,6 @@
       "Rent And Landing Fees": 99.4,
       "Gross Profit": 45046.97,
       "Cost Of Revenue": 13173.14,
-      "Total Revenue": 58220.11,
       "Operating Revenue": 58220.11
     },
     "balance_sheet": {
@@ -404,7 +400,6 @@
       "Insurance And Claims": 32247.5727,
       "Rent And Landing Fees": 2433.6823,
       "Salaries And Wages": 25279.1429,
-      "Total Revenue": 223407.1181,
       "Operating Revenue": 223407.1181,
       "Occupancy And Equipment": 4694.7554,
       "Professional Expense And Contract Services Expense": 264.9368,

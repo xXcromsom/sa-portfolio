@@ -1,22 +1,12 @@
 {
   "tolerance": 0.01,
-  "comparisons": 44,
+  "comparisons": 42,
   "counts": {
-    "match": 41,
-    "definition difference": 3,
+    "match": 40,
+    "definition difference": 2,
     "extraction error": 0
   },
   "rows": [
-    {
-      "ticker": "HINDUNILVR.NS",
-      "field": "Revenue",
-      "reference": "Yahoo",
-      "ai": 64468,
-      "ref": 63763.0,
-      "gap": 0.0110565688565469,
-      "status": "definition difference",
-      "note": "Yahoo 'Total Revenue' appears to exclude other operating revenue"
-    },
     {
       "ticker": "HINDUNILVR.NS",
       "field": "Net profit to owners",
@@ -144,16 +134,6 @@
       "ai": 10999,
       "ref": 10999,
       "gap": 0.0,
-      "status": "match",
-      "note": ""
-    },
-    {
-      "ticker": "SUNPHARMA.NS",
-      "field": "Revenue",
-      "reference": "Yahoo",
-      "ai": 58462.04,
-      "ref": 58220.11,
-      "gap": 0.004155437013087064,
       "status": "match",
       "note": ""
     },
