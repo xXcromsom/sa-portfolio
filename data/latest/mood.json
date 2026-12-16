@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-15",
   "components": {
     "momentum": "Price vs its 125-day average",
     "rsi": "14-day RSI",
@@ -8,61 +8,61 @@
   },
   "stocks": {
     "HINDUNILVR.NS": {
-      "as_of": "2026-12-16",
-      "mood": 61.33333333333333,
+      "as_of": "2026-12-15",
+      "mood": 62.60000000000001,
       "zone": "Greed",
       "components": {
-        "momentum": 85.73333333333333,
-        "rsi": 77.73333333333333,
-        "calm": 9.733333333333333,
-        "near_high": 72.13333333333334
+        "momentum": 86.26666666666667,
+        "rsi": 80.53333333333333,
+        "calm": 9.866666666666667,
+        "near_high": 73.73333333333333
       },
-      "excess_after_fear": 0.013664132041425449,
-      "excess_after_greed": -0.022248337334091695,
+      "excess_after_fear": 0.013664129290206207,
+      "excess_after_greed": -0.02224833042522148,
       "fear_days": 444,
       "greed_days": 183,
-      "p_nonoverlapping": 0.10892343680225682,
+      "p_nonoverlapping": 0.10892308564647508,
       "n_nonoverlapping": 109
     },
     "SUNPHARMA.NS": {
-      "as_of": "2026-12-16",
-      "mood": 68.8,
+      "as_of": "2026-12-15",
+      "mood": 67.2,
       "zone": "Greed",
       "components": {
-        "momentum": 78.8,
-        "rsi": 91.73333333333333,
-        "calm": 4.666666666666667,
+        "momentum": 74.66666666666667,
+        "rsi": 87.2,
+        "calm": 6.933333333333333,
         "near_high": 100.0
       },
-      "excess_after_fear": 0.011114735350891672,
-      "excess_after_greed": 0.005347261249801644,
+      "excess_after_fear": 0.011114732623595846,
+      "excess_after_greed": 0.005347263246911186,
       "fear_days": 285,
       "greed_days": 512,
-      "p_nonoverlapping": 0.6360410761745459,
+      "p_nonoverlapping": 0.6360413181316853,
       "n_nonoverlapping": 109
     },
     "ICICIBANK.NS": {
-      "as_of": "2026-12-16",
-      "mood": 58.93333333333334,
+      "as_of": "2026-12-15",
+      "mood": 65.53333333333333,
       "zone": "Greed",
       "components": {
-        "momentum": 96.66666666666667,
-        "rsi": 65.06666666666666,
-        "calm": 5.066666666666666,
-        "near_high": 68.93333333333334
+        "momentum": 97.86666666666667,
+        "rsi": 76.66666666666667,
+        "calm": 6.133333333333333,
+        "near_high": 81.46666666666667
       },
-      "excess_after_fear": 0.003920928608072678,
-      "excess_after_greed": 0.001548467932949817,
+      "excess_after_fear": 0.003920930435341845,
+      "excess_after_greed": 0.0015484631131792164,
       "fear_days": 303,
       "greed_days": 313,
-      "p_nonoverlapping": 0.933754618381943,
+      "p_nonoverlapping": 0.9337537669995347,
       "n_nonoverlapping": 109
     }
   },
   "vix": {
-    "as_of": "2026-12-16",
-    "level": 14.522500038146973,
-    "one_year_percentile": 0.568,
+    "as_of": "2026-12-15",
+    "level": 14.25,
+    "one_year_percentile": 0.536,
     "quintiles": [
       {
         "quintile": 1,
@@ -82,7 +82,7 @@
         "quintile": 3,
         "low": 14.140000343322754,
         "high": 16.020000457763672,
-        "forward": 0.009015947314851834,
+        "forward": 0.009024911867327172,
         "days": 522.0
       },
       {
@@ -102,17 +102,17 @@
     ],
     "slope_all": {
       "n": 134,
-      "slope_per_point": 0.0017981651843042958,
-      "r": 0.23404488634092643,
-      "p": 0.006492867141344532
+      "slope_per_point": 0.00179725135059441,
+      "r": 0.23388037771894019,
+      "p": 0.0065316349486928965
     },
     "slope_without_covid": {
       "n": 129,
-      "slope_per_point": 0.00181508158224401,
-      "r": 0.18925037238363104,
-      "p": 0.031713761837147206
+      "slope_per_point": 0.0018145009476211152,
+      "r": 0.18913623617659578,
+      "p": 0.031818721378442244
     },
-    "same_day_correlation": -0.5528392809869755
+    "same_day_correlation": -0.552898687186964
   },
   "vix_error": null,
   "tone": {
@@ -120,8 +120,8 @@
       "next_r": 0.04213627394484919,
       "next_p": 0.7714019883388521,
       "next_n": 50,
-      "same_day_r": 0.03933480624190798,
-      "same_day_p": 0.5367013941679084,
+      "same_day_r": 0.039334825165505814,
+      "same_day_p": 0.5367011980691887,
       "same_day_n": 249
     },
     "SUNPHARMA.NS": {
