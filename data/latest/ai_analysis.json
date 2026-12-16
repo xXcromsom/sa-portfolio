@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "technical_analysis": [
     {
       "ticker": "HINDUNILVR.NS",
       "rule": "Buy and hold",
-      "cagr": 0.1219,
+      "cagr": 0.1216,
       "volatility": 0.2211,
-      "sharpe": 0.387,
+      "sharpe": 0.3857,
       "max_drawdown": -0.366,
       "time_invested": 1.0,
       "trades_per_year": 0.0
@@ -34,9 +34,9 @@
     {
       "ticker": "SUNPHARMA.NS",
       "rule": "Buy and hold",
-      "cagr": 0.1165,
-      "volatility": 0.2738,
-      "sharpe": 0.3431,
+      "cagr": 0.118,
+      "volatility": 0.2739,
+      "sharpe": 0.3479,
       "max_drawdown": -0.5553,
       "time_invested": 1.0,
       "trades_per_year": 0.0
@@ -64,9 +64,9 @@
     {
       "ticker": "ICICIBANK.NS",
       "rule": "Buy and hold",
-      "cagr": 0.2138,
+      "cagr": 0.2125,
       "volatility": 0.2904,
-      "sharpe": 0.6274,
+      "sharpe": 0.6236,
       "max_drawdown": -0.4831,
       "time_invested": 1.0,
       "trades_per_year": 0.0
@@ -74,9 +74,9 @@
     {
       "ticker": "ICICIBANK.NS",
       "rule": "Trend (50/200 DMA)",
-      "cagr": 0.1329,
+      "cagr": 0.1317,
       "volatility": 0.2471,
-      "sharpe": 0.4109,
+      "sharpe": 0.4064,
       "max_drawdown": -0.4831,
       "time_invested": 0.7926,
       "trades_per_year": 1.0088
@@ -94,9 +94,9 @@
     {
       "ticker": "^NSEI",
       "rule": "Buy and hold",
-      "cagr": 0.1174,
+      "cagr": 0.1169,
       "volatility": 0.1623,
-      "sharpe": 0.435,
+      "sharpe": 0.4321,
       "max_drawdown": -0.3844,
       "time_invested": 1.0,
       "trades_per_year": 0.0
@@ -104,9 +104,9 @@
     {
       "ticker": "^NSEI",
       "rule": "Trend (50/200 DMA)",
-      "cagr": 0.0462,
-      "volatility": 0.1232,
-      "sharpe": -0.0075,
+      "cagr": 0.0457,
+      "volatility": 0.1233,
+      "sharpe": -0.0113,
       "max_drawdown": -0.395,
       "time_invested": 0.735,
       "trades_per_year": 1.6141
@@ -126,25 +126,25 @@
     "correlation_full": {
       "HUL": {
         "HUL": 1.0,
-        "Sun Pharma": 0.164,
+        "Sun Pharma": 0.163,
         "ICICI Bank": 0.238,
-        "Nifty 50 TR": 0.444
+        "Nifty 50 TR": 0.445
       },
       "Sun Pharma": {
-        "HUL": 0.164,
+        "HUL": 0.163,
         "Sun Pharma": 1.0,
-        "ICICI Bank": 0.226,
-        "Nifty 50 TR": 0.385
+        "ICICI Bank": 0.225,
+        "Nifty 50 TR": 0.384
       },
       "ICICI Bank": {
         "HUL": 0.238,
-        "Sun Pharma": 0.226,
+        "Sun Pharma": 0.225,
         "ICICI Bank": 1.0,
         "Nifty 50 TR": 0.703
       },
       "Nifty 50 TR": {
-        "HUL": 0.444,
-        "Sun Pharma": 0.385,
+        "HUL": 0.445,
+        "Sun Pharma": 0.384,
         "ICICI Bank": 0.703,
         "Nifty 50 TR": 1.0
       }
@@ -152,25 +152,25 @@
     "correlation_5y": {
       "HUL": {
         "HUL": 1.0,
-        "Sun Pharma": 0.164,
+        "Sun Pharma": 0.163,
         "ICICI Bank": 0.226,
-        "Nifty 50 TR": 0.403
+        "Nifty 50 TR": 0.404
       },
       "Sun Pharma": {
-        "HUL": 0.164,
+        "HUL": 0.163,
         "Sun Pharma": 1.0,
-        "ICICI Bank": 0.23,
-        "Nifty 50 TR": 0.394
+        "ICICI Bank": 0.227,
+        "Nifty 50 TR": 0.391
       },
       "ICICI Bank": {
         "HUL": 0.226,
-        "Sun Pharma": 0.23,
+        "Sun Pharma": 0.227,
         "ICICI Bank": 1.0,
         "Nifty 50 TR": 0.688
       },
       "Nifty 50 TR": {
-        "HUL": 0.403,
-        "Sun Pharma": 0.394,
+        "HUL": 0.404,
+        "Sun Pharma": 0.391,
         "ICICI Bank": 0.688,
         "Nifty 50 TR": 1.0
       }
@@ -192,13 +192,13 @@
     },
     "risk_share_latest": {
       "HUL": 0.303,
-      "Sun Pharma": 0.115,
-      "ICICI Bank": 0.582
+      "Sun Pharma": 0.114,
+      "ICICI Bank": 0.583
     },
     "weights": {
-      "HINDUNILVR.NS": 0.3078,
-      "SUNPHARMA.NS": 0.1921,
-      "ICICIBANK.NS": 0.5001
+      "HINDUNILVR.NS": 0.3079,
+      "SUNPHARMA.NS": 0.1919,
+      "ICICIBANK.NS": 0.5003
     },
     "stress": {
       "COVID crash (Feb-Mar 2020)": {
@@ -223,26 +223,26 @@
         "Nifty 50": -0.0592
       },
       "2026 drawdown (02 Jan 2026 to now)": {
-        "HUL": -0.0532,
-        "Sun Pharma": 0.1929,
-        "ICICI Bank": 0.2406,
-        "Portfolio P": 0.1452,
-        "Nifty 50": -0.0052
+        "HUL": -0.0558,
+        "Sun Pharma": 0.2089,
+        "ICICI Bank": 0.2272,
+        "Portfolio P": 0.1411,
+        "Nifty 50": -0.0098
       }
     }
   },
   "event_study": {
     "events": 72,
-    "mean_car_positive_surprise": 0.00967600247761207,
-    "mean_car_negative_surprise": -0.014224069594112149,
-    "slope_car_on_surprise": 0.10844041408491405,
-    "correlation": 0.34765080731300135,
+    "mean_car_positive_surprise": 0.008230833166271153,
+    "mean_car_negative_surprise": -0.014128644366259213,
+    "slope_car_on_surprise": -0.00023861587924135793,
+    "correlation": -0.0014039101968677666,
     "rows": [
       {
         "date": "2026-10-28",
         "car": 0.018,
         "raw_return": 0.02177,
-        "surprise_pct": -40.17,
+        "surprise_pct": 2.51,
         "ticker": "HINDUNILVR.NS"
       },
       {
@@ -256,14 +256,14 @@
         "date": "2026-04-30",
         "car": 0.00614,
         "raw_return": 0.00865,
-        "surprise_pct": 2.02,
+        "surprise_pct": 5.76,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2026-02-12",
         "car": -0.05384,
         "raw_return": -0.06048,
-        "surprise_pct": -41.11,
+        "surprise_pct": 172.81,
         "ticker": "HINDUNILVR.NS"
       },
       {
@@ -277,7 +277,7 @@
         "date": "2025-07-31",
         "car": 0.04606,
         "raw_return": 0.0408,
-        "surprise_pct": 12.78,
+        "surprise_pct": 11.63,
         "ticker": "HINDUNILVR.NS"
       },
       {
@@ -298,28 +298,28 @@
         "date": "2024-10-23",
         "car": -0.06661,
         "raw_return": -0.06996,
-        "surprise_pct": -2.28,
+        "surprise_pct": -3.44,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2024-07-23",
         "car": -0.00184,
         "raw_return": -0.00365,
-        "surprise_pct": 0.37,
+        "surprise_pct": 1.7,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2024-04-24",
         "car": -0.00884,
         "raw_return": -0.00475,
-        "surprise_pct": -3.0,
+        "surprise_pct": 3.27,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2024-01-19",
         "car": -0.06419,
         "raw_return": -0.0731,
-        "surprise_pct": -2.51,
+        "surprise_pct": -2.45,
         "ticker": "HINDUNILVR.NS"
       },
       {
@@ -333,21 +333,21 @@
         "date": "2023-07-20",
         "car": -0.02875,
         "raw_return": -0.02937,
-        "surprise_pct": -1.03,
+        "surprise_pct": -2.03,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2023-04-27",
         "car": -0.02542,
         "raw_return": -0.01331,
-        "surprise_pct": -3.48,
+        "surprise_pct": -4.94,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2023-01-19",
         "car": -0.04563,
         "raw_return": -0.04454,
-        "surprise_pct": 5.84,
+        "surprise_pct": 1.47,
         "ticker": "HINDUNILVR.NS"
       },
       {
@@ -380,7 +380,7 @@
       },
       {
         "date": "2021-10-19",
-        "car": -0.06541,
+        "car": -0.0654,
         "raw_return": -0.0645,
         "surprise_pct": -3.28,
         "ticker": "HINDUNILVR.NS"
@@ -746,7 +746,7 @@
   },
   "forecasts": {
     "HINDUNILVR.NS": {
-      "price": 2180.0,
+      "price": 2174.0,
       "eps_ttm": 47.618925831202,
       "consensus_eps": {
         "0y": {
@@ -760,20 +760,20 @@
           "growth": 0.10560001
         }
       },
-      "analyst_target_mean": 2234.6572,
-      "analyst_target_upside": 0.02507211009174326,
+      "analyst_target_mean": 2236.5144,
+      "analyst_target_upside": 0.0287554737810487,
       "analyst_target_range": [
         1800.0,
         2750.0
       ],
       "our_comps_on_next_year_eps": 2359.0056344192944,
-      "our_comps_fwd_upside": 0.08211267633912578,
+      "our_comps_fwd_upside": 0.08509918786536086,
       "our_model_value": 1079.12,
-      "our_model_upside": -0.5049908256880735,
-      "our_blended_upside": -0.269752
+      "our_model_upside": -0.5036246550137995,
+      "our_blended_upside": -0.267737
     },
     "SUNPHARMA.NS": {
-      "price": 2042.5999755859375,
+      "price": 2070.0,
       "eps_ttm": 52.688622754491,
       "consensus_eps": {
         "0y": {
@@ -782,25 +782,25 @@
           "growth": 0.020299999
         },
         "+1y": {
-          "avg": 62.32937,
+          "avg": 62.31508,
           "analysts": 28,
-          "growth": 0.1745
+          "growth": 0.1742
         }
       },
-      "analyst_target_mean": 2107.9395,
-      "analyst_target_upside": 0.0319884094756826,
+      "analyst_target_mean": 2107.3333,
+      "analyst_target_upside": 0.018035410628019166,
       "analyst_target_range": [
         1770.0,
         2320.0
       ],
-      "our_comps_on_next_year_eps": 2013.2356758510746,
-      "our_comps_fwd_upside": -0.014375942468343283,
+      "our_comps_on_next_year_eps": 2012.7741095331749,
+      "our_comps_fwd_upside": -0.02764535771344212,
       "our_model_value": 747.63,
-      "our_model_upside": -0.6339811960560041,
-      "our_blended_upside": -0.400404
+      "our_model_upside": -0.6388260869565218,
+      "our_blended_upside": -0.408341
     },
     "ICICIBANK.NS": {
-      "price": 1667.5,
+      "price": 1649.4000244140625,
       "eps_ttm": 80.3869047619048,
       "consensus_eps": {
         "0y": {
@@ -815,16 +815,16 @@
         }
       },
       "analyst_target_mean": 1792.878,
-      "analyst_target_upside": 0.07518920539730134,
+      "analyst_target_upside": 0.08698797954541493,
       "analyst_target_range": [
         1650.0,
         2100.0
       ],
       "our_comps_on_next_year_eps": 1389.1581778543643,
-      "our_comps_fwd_upside": -0.16692163247114578,
+      "our_comps_fwd_upside": -0.15777970335131242,
       "our_model_value": 574.65,
-      "our_model_upside": -0.6553823088455772,
-      "our_blended_upside": -0.48615
+      "our_model_upside": -0.6516005871867618,
+      "our_blended_upside": -0.480511
     }
   },
   "extraction": {

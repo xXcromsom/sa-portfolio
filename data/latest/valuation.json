@@ -1,20 +1,20 @@
 {
-  "latest_price_date": "2026-12-15",
+  "latest_price_date": "2026-12-16",
   "securities": {
     "HINDUNILVR.NS": {
       "name": "Hindustan Unilever",
       "model": "Two-stage DDM",
       "workbook_price": 1861.9,
-      "latest_price": 2180.0,
+      "latest_price": 2174.0,
       "cost_of_equity": 0.097792,
       "intrinsic_value": 1079.12,
       "comps_value": 2104.76,
       "blended_value": 1591.94,
       "market_implied_growth": 0.074139,
       "upside_vs_latest": {
-        "intrinsic": -0.504989,
-        "comps": -0.034515,
-        "blended": -0.269752
+        "intrinsic": -0.503623,
+        "comps": -0.031851,
+        "blended": -0.267737
       },
       "workbook_verdict": "Fairly valued"
     },
@@ -22,16 +22,16 @@
       "name": "Sun Pharma",
       "model": "Two-stage residual income",
       "workbook_price": 1759.8,
-      "latest_price": 2042.6,
+      "latest_price": 2070.0,
       "cost_of_equity": 0.100893,
       "intrinsic_value": 747.63,
       "comps_value": 1701.84,
       "blended_value": 1224.73,
       "market_implied_growth": 0.086324,
       "upside_vs_latest": {
-        "intrinsic": -0.633983,
-        "comps": -0.166825,
-        "blended": -0.400404
+        "intrinsic": -0.638828,
+        "comps": -0.177854,
+        "blended": -0.408341
       },
       "workbook_verdict": "Overvalued"
     },
@@ -39,16 +39,16 @@
       "name": "ICICI Bank",
       "model": "Two-stage residual income (bank)",
       "workbook_price": 1350.5,
-      "latest_price": 1667.5,
+      "latest_price": 1649.4,
       "cost_of_equity": 0.146729,
       "intrinsic_value": 574.65,
       "comps_value": 1139.04,
       "blended_value": 856.84,
       "market_implied_growth": 0.138877,
       "upside_vs_latest": {
-        "intrinsic": -0.655384,
-        "comps": -0.316917,
-        "blended": -0.48615
+        "intrinsic": -0.651602,
+        "comps": -0.309421,
+        "blended": -0.480511
       },
       "workbook_verdict": "Overvalued"
     }
