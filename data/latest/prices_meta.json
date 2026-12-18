@@ -1,9 +1,9 @@
 {
   "source": "Yahoo Finance via yfinance (auto_adjust=True)",
-  "fetched_at_utc": "2026-12-17T18:00:19+00:00",
+  "fetched_at_utc": "2026-12-18T17:48:31+00:00",
   "first_date": "2016-01-04",
-  "last_date": "2026-12-17",
-  "observations": 2700,
+  "last_date": "2026-12-18",
+  "observations": 2701,
   "dropped_incomplete_dates": [
     "2016-01-01",
     "2016-08-12",
