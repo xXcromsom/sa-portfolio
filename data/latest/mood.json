@@ -17,11 +17,11 @@
         "calm": 13.066666666666665,
         "near_high": 73.6
       },
-      "excess_after_fear": 0.013664131330697849,
-      "excess_after_greed": -0.02224833503350522,
+      "excess_after_fear": 0.013664122020785907,
+      "excess_after_greed": -0.022248353023403132,
       "fear_days": 444,
       "greed_days": 183,
-      "p_nonoverlapping": 0.10892205588545682,
+      "p_nonoverlapping": 0.10892232665771266,
       "n_nonoverlapping": 110
     },
     "SUNPHARMA.NS": {
@@ -34,11 +34,11 @@
         "calm": 3.3333333333333335,
         "near_high": 100.0
       },
-      "excess_after_fear": 0.011114735892095629,
-      "excess_after_greed": 0.005347262469151751,
+      "excess_after_fear": 0.011114728445393575,
+      "excess_after_greed": 0.005347264865594719,
       "fear_days": 285,
       "greed_days": 512,
-      "p_nonoverlapping": 0.6360396564382235,
+      "p_nonoverlapping": 0.6360412375904455,
       "n_nonoverlapping": 110
     },
     "ICICIBANK.NS": {
@@ -51,18 +51,18 @@
         "calm": 4.266666666666667,
         "near_high": 59.73333333333334
       },
-      "excess_after_fear": 0.003920923971858435,
-      "excess_after_greed": 0.0016555426688257783,
+      "excess_after_fear": 0.0039209266188384665,
+      "excess_after_greed": 0.0016555559789430882,
       "fear_days": 303,
       "greed_days": 316,
-      "p_nonoverlapping": 0.9102264425125998,
+      "p_nonoverlapping": 0.9102271526244314,
       "n_nonoverlapping": 110
     }
   },
   "vix": {
     "as_of": "2026-12-18",
-    "level": 13.392499923706055,
-    "one_year_percentile": 0.424,
+    "level": 13.390000343322754,
+    "one_year_percentile": 0.422,
     "quintiles": [
       {
         "quintile": 1,
@@ -112,33 +112,33 @@
       "r": 0.18913623617659578,
       "p": 0.031818721378442244
     },
-    "same_day_correlation": -0.5528519984957714
+    "same_day_correlation": -0.5528515573935434
   },
   "vix_error": null,
   "tone": {
     "HINDUNILVR.NS": {
-      "next_r": 0.04213627394484919,
-      "next_p": 0.7714019883388521,
-      "next_n": 50,
-      "same_day_r": 0.03933480624190798,
-      "same_day_p": 0.5367013941679084,
-      "same_day_n": 249
+      "next_r": 0.0668081777252921,
+      "next_p": 0.6312364115997796,
+      "next_n": 54,
+      "same_day_r": 0.02232331229098909,
+      "same_day_p": 0.7155070904325604,
+      "same_day_n": 269
     },
     "SUNPHARMA.NS": {
-      "next_r": 0.0767045436689047,
-      "next_p": 0.6003873286250864,
-      "next_n": 49,
-      "same_day_r": 0.1512987768862855,
-      "same_day_p": 0.018520531847378372,
-      "same_day_n": 242
+      "next_r": 0.038583304478050445,
+      "next_p": 0.7817823150076634,
+      "next_n": 54,
+      "same_day_r": 0.11557700700276817,
+      "same_day_p": 0.05881547309121103,
+      "same_day_n": 268
     },
     "ICICIBANK.NS": {
-      "next_r": -0.03065597121314233,
-      "next_p": 0.8326240744124916,
-      "next_n": 50,
-      "same_day_r": 0.07275863425075905,
-      "same_day_p": 0.25364982425892646,
-      "same_day_n": 248
+      "next_r": -0.07309430102069413,
+      "next_p": 0.5993979578936668,
+      "next_n": 54,
+      "same_day_r": 0.05617299858284766,
+      "same_day_p": 0.36056446457904595,
+      "same_day_n": 267
     }
   },
   "market_mood_snapshot": {

@@ -1,28 +1,28 @@
 {
   "headlines": {
     "HINDUNILVR.NS": {
-      "count": 713,
+      "count": 942,
       "first": "2025-11-05",
-      "last": "2026-11-06",
-      "mean_tone": 0.06313238407421183,
-      "pct_positive": 0.3169705469845722,
-      "pct_negative": 0.2496493688639551
+      "last": "2026-12-19",
+      "mean_tone": 0.06669133306567947,
+      "pct_positive": 0.31422505307855625,
+      "pct_negative": 0.24522292993630573
     },
     "ICICIBANK.NS": {
-      "count": 1206,
+      "count": 1706,
       "first": "2025-11-04",
-      "last": "2026-11-07",
-      "mean_tone": 0.11816335449560512,
-      "pct_positive": 0.2960199004975124,
-      "pct_negative": 0.17827529021558872
+      "last": "2026-12-19",
+      "mean_tone": 0.14788719057487618,
+      "pct_positive": 0.3141852286049238,
+      "pct_negative": 0.16354044548651817
     },
     "SUNPHARMA.NS": {
-      "count": 850,
+      "count": 1268,
       "first": "2025-11-04",
-      "last": "2026-11-07",
-      "mean_tone": 0.19008931595010353,
-      "pct_positive": 0.3847058823529412,
-      "pct_negative": 0.17882352941176471
+      "last": "2026-12-19",
+      "mean_tone": 0.20586905325836374,
+      "pct_positive": 0.3951104100946372,
+      "pct_negative": 0.17034700315457413
     }
   },
   "monthly_headline_tone": [
@@ -43,79 +43,86 @@
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-01",
-      "headlines": 32,
-      "tone": -0.1207,
-      "pct_negative": 0.375
+      "headlines": 42,
+      "tone": -0.1091,
+      "pct_negative": 0.381
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-02",
-      "headlines": 94,
-      "tone": 0.1219,
-      "pct_negative": 0.1809
+      "headlines": 103,
+      "tone": 0.1127,
+      "pct_negative": 0.1845
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-03",
-      "headlines": 29,
-      "tone": 0.0323,
-      "pct_negative": 0.2069
+      "headlines": 35,
+      "tone": -0.038,
+      "pct_negative": 0.2571
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-04",
-      "headlines": 79,
-      "tone": 0.2177,
-      "pct_negative": 0.1899
+      "headlines": 82,
+      "tone": 0.2222,
+      "pct_negative": 0.1829
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-05",
-      "headlines": 41,
-      "tone": 0.2204,
-      "pct_negative": 0.1463
+      "headlines": 53,
+      "tone": 0.2038,
+      "pct_negative": 0.1321
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-06",
-      "headlines": 45,
-      "tone": 0.1208,
-      "pct_negative": 0.1333
+      "headlines": 61,
+      "tone": 0.1466,
+      "pct_negative": 0.1148
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-07",
-      "headlines": 102,
-      "tone": -0.1157,
-      "pct_negative": 0.4216
+      "headlines": 122,
+      "tone": -0.1211,
+      "pct_negative": 0.418
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-08",
-      "headlines": 71,
-      "tone": 0.0833,
-      "pct_negative": 0.2958
+      "headlines": 77,
+      "tone": 0.0684,
+      "pct_negative": 0.2987
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-09",
-      "headlines": 61,
-      "tone": 0.0473,
-      "pct_negative": 0.2623
+      "headlines": 70,
+      "tone": 0.0222,
+      "pct_negative": 0.2714
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-10",
-      "headlines": 75,
-      "tone": -0.0341,
-      "pct_negative": 0.32
+      "headlines": 115,
+      "tone": 0.0735,
+      "pct_negative": 0.287
     },
     {
       "ticker": "HINDUNILVR.NS",
       "month": "2026-11",
-      "headlines": 23,
-      "tone": 0.3445,
-      "pct_negative": 0.087
+      "headlines": 74,
+      "tone": 0.2119,
+      "pct_negative": 0.1216
+    },
+    {
+      "ticker": "HINDUNILVR.NS",
+      "month": "2026-12",
+      "headlines": 47,
+      "tone": 0.0115,
+      "pct_negative": 0.2766
     },
     {
       "ticker": "ICICIBANK.NS",
@@ -134,79 +141,86 @@
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-01",
-      "headlines": 109,
-      "tone": -0.1829,
-      "pct_negative": 0.4128
+      "headlines": 135,
+      "tone": -0.0805,
+      "pct_negative": 0.3556
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-02",
-      "headlines": 66,
-      "tone": 0.172,
-      "pct_negative": 0.2121
+      "headlines": 74,
+      "tone": 0.175,
+      "pct_negative": 0.1892
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-03",
-      "headlines": 98,
-      "tone": -0.1037,
-      "pct_negative": 0.3367
+      "headlines": 111,
+      "tone": -0.1353,
+      "pct_negative": 0.3604
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-04",
-      "headlines": 125,
-      "tone": 0.2926,
-      "pct_negative": 0.112
+      "headlines": 178,
+      "tone": 0.2698,
+      "pct_negative": 0.1292
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-05",
-      "headlines": 86,
-      "tone": 0.0353,
-      "pct_negative": 0.2093
+      "headlines": 97,
+      "tone": 0.0422,
+      "pct_negative": 0.2062
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-06",
-      "headlines": 104,
-      "tone": 0.1844,
-      "pct_negative": 0.0962
+      "headlines": 138,
+      "tone": 0.2064,
+      "pct_negative": 0.1014
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-07",
-      "headlines": 117,
-      "tone": 0.3382,
-      "pct_negative": 0.1111
+      "headlines": 151,
+      "tone": 0.323,
+      "pct_negative": 0.1192
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-08",
-      "headlines": 96,
-      "tone": 0.0898,
-      "pct_negative": 0.1458
+      "headlines": 138,
+      "tone": 0.0974,
+      "pct_negative": 0.1594
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-09",
-      "headlines": 107,
-      "tone": 0.0024,
-      "pct_negative": 0.1776
+      "headlines": 150,
+      "tone": 0.0665,
+      "pct_negative": 0.1733
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-10",
-      "headlines": 161,
-      "tone": 0.1244,
-      "pct_negative": 0.1429
+      "headlines": 221,
+      "tone": 0.1494,
+      "pct_negative": 0.1538
     },
     {
       "ticker": "ICICIBANK.NS",
       "month": "2026-11",
-      "headlines": 34,
-      "tone": 0.326,
-      "pct_negative": 0.0588
+      "headlines": 112,
+      "tone": 0.3022,
+      "pct_negative": 0.0536
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "month": "2026-12",
+      "headlines": 98,
+      "tone": 0.2313,
+      "pct_negative": 0.0408
     },
     {
       "ticker": "SUNPHARMA.NS",
@@ -225,79 +239,86 @@
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-01",
-      "headlines": 38,
-      "tone": 0.3212,
-      "pct_negative": 0.1579
+      "headlines": 59,
+      "tone": 0.3523,
+      "pct_negative": 0.1695
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-02",
-      "headlines": 43,
-      "tone": 0.2028,
-      "pct_negative": 0.1395
+      "headlines": 65,
+      "tone": 0.2109,
+      "pct_negative": 0.1538
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-03",
-      "headlines": 39,
-      "tone": 0.2019,
-      "pct_negative": 0.1282
+      "headlines": 61,
+      "tone": 0.2938,
+      "pct_negative": 0.082
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-04",
-      "headlines": 105,
-      "tone": 0.0829,
-      "pct_negative": 0.2
+      "headlines": 138,
+      "tone": 0.121,
+      "pct_negative": 0.1667
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-05",
-      "headlines": 103,
-      "tone": 0.1894,
-      "pct_negative": 0.1748
+      "headlines": 123,
+      "tone": 0.203,
+      "pct_negative": 0.1463
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-06",
-      "headlines": 63,
-      "tone": 0.2148,
-      "pct_negative": 0.0794
+      "headlines": 70,
+      "tone": 0.176,
+      "pct_negative": 0.1143
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-07",
-      "headlines": 106,
-      "tone": 0.2664,
-      "pct_negative": 0.1887
+      "headlines": 138,
+      "tone": 0.2422,
+      "pct_negative": 0.1884
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-08",
-      "headlines": 76,
-      "tone": 0.1227,
-      "pct_negative": 0.2237
+      "headlines": 88,
+      "tone": 0.1162,
+      "pct_negative": 0.2386
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-09",
-      "headlines": 86,
-      "tone": 0.3572,
-      "pct_negative": 0.0698
+      "headlines": 110,
+      "tone": 0.3212,
+      "pct_negative": 0.1
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-10",
-      "headlines": 78,
-      "tone": 0.024,
-      "pct_negative": 0.2949
+      "headlines": 131,
+      "tone": -0.0046,
+      "pct_negative": 0.3206
     },
     {
       "ticker": "SUNPHARMA.NS",
       "month": "2026-11",
-      "headlines": 38,
-      "tone": 0.0839,
-      "pct_negative": 0.3158
+      "headlines": 109,
+      "tone": 0.156,
+      "pct_negative": 0.2018
+    },
+    {
+      "ticker": "SUNPHARMA.NS",
+      "month": "2026-12",
+      "headlines": 101,
+      "tone": 0.4116,
+      "pct_negative": 0.0693
     }
   ],
   "transcripts": [
