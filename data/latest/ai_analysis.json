@@ -233,23 +233,23 @@
   },
   "event_study": {
     "events": 72,
-    "mean_car_positive_surprise": 0.009675976474792031,
-    "mean_car_negative_surprise": -0.014224063884740299,
-    "slope_car_on_surprise": 0.11042993723565865,
-    "correlation": 0.3553309409864798,
+    "mean_car_positive_surprise": 0.009845938488768344,
+    "mean_car_negative_surprise": -0.01562530473834664,
+    "slope_car_on_surprise": 0.14510188813957464,
+    "correlation": 0.41884310907631933,
     "rows": [
       {
         "date": "2026-10-28",
         "car": 0.018,
         "raw_return": 0.02177,
-        "surprise_pct": -40.17,
+        "surprise_pct": 2.51,
         "ticker": "HINDUNILVR.NS"
       },
       {
         "date": "2026-07-28",
         "car": -0.02179,
         "raw_return": -0.01268,
-        "surprise_pct": -3.09,
+        "surprise_pct": -0.72,
         "ticker": "HINDUNILVR.NS"
       },
       {
