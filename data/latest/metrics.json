@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "assumptions": {
     "periods_per_year": 252,
     "risk_free_rate": 0.055199,
@@ -14,10 +14,10 @@
   },
   "data": {
     "source": "Yahoo Finance via yfinance (auto_adjust=True)",
-    "fetched_at_utc": "2026-12-21T21:13:51+00:00",
+    "fetched_at_utc": "2026-12-22T19:32:39+00:00",
     "first_date": "2016-01-04",
-    "last_date": "2026-12-18",
-    "observations": 2701,
+    "last_date": "2026-12-21",
+    "observations": 2702,
     "dropped_incomplete_dates": [
       "2016-01-01",
       "2016-08-12",
@@ -26,7 +26,7 @@
       "2019-10-27",
       "2020-11-14",
       "2026-01-15",
-      "2026-12-21"
+      "2026-12-22"
     ],
     "demerger_adjustments": [
       {
@@ -44,66 +44,66 @@
   },
   "securities": {
     "HINDUNILVR.NS": {
-      "cagr": 0.111018,
-      "mean_return": 0.129456,
-      "volatility": 0.220583,
-      "sharpe": 0.343276,
-      "sortino": 0.523532,
+      "cagr": 0.110865,
+      "mean_return": 0.129309,
+      "volatility": 0.220542,
+      "sharpe": 0.342675,
+      "sortino": 0.522614,
       "max_drawdown": -0.36601,
-      "skewness": 0.771664,
-      "excess_kurtosis": 8.257835,
-      "var_95_daily": 0.019633,
-      "es_95_daily": 0.02865,
-      "beta": 0.607774,
-      "treynor": 0.124587,
-      "jensen_alpha": 0.025267,
-      "capm_required_return": 0.098229
+      "skewness": 0.771926,
+      "excess_kurtosis": 8.262017,
+      "var_95_daily": 0.019632,
+      "es_95_daily": 0.028584,
+      "beta": 0.607708,
+      "treynor": 0.124359,
+      "jensen_alpha": 0.02552,
+      "capm_required_return": 0.098225
     },
     "SUNPHARMA.NS": {
-      "cagr": 0.106742,
-      "mean_return": 0.138344,
-      "volatility": 0.271714,
-      "sharpe": 0.311388,
-      "sortino": 0.452501,
+      "cagr": 0.106186,
+      "mean_return": 0.137828,
+      "volatility": 0.271669,
+      "sharpe": 0.309542,
+      "sortino": 0.449812,
       "max_drawdown": -0.623092,
-      "skewness": 0.043935,
-      "excess_kurtosis": 4.933867,
-      "var_95_daily": 0.024839,
-      "es_95_daily": 0.037583,
-      "beta": 0.647077,
-      "treynor": 0.130755,
-      "jensen_alpha": 0.030892,
-      "capm_required_return": 0.101012
+      "skewness": 0.044287,
+      "excess_kurtosis": 4.936224,
+      "var_95_daily": 0.024837,
+      "es_95_daily": 0.037489,
+      "beta": 0.647102,
+      "treynor": 0.129953,
+      "jensen_alpha": 0.030794,
+      "capm_required_return": 0.101014
     },
     "ICICIBANK.NS": {
-      "cagr": 0.208485,
-      "mean_return": 0.233619,
-      "volatility": 0.297608,
-      "sharpe": 0.604433,
-      "sortino": 0.909591,
+      "cagr": 0.207578,
+      "mean_return": 0.232854,
+      "volatility": 0.297563,
+      "sharpe": 0.601953,
+      "sortino": 0.90583,
       "max_drawdown": -0.483072,
-      "skewness": 0.257779,
-      "excess_kurtosis": 9.498146,
-      "var_95_daily": 0.025226,
-      "es_95_daily": 0.040055,
-      "beta": 1.295917,
-      "treynor": 0.138808,
-      "jensen_alpha": 0.072305,
-      "capm_required_return": 0.14695
+      "skewness": 0.258255,
+      "excess_kurtosis": 9.501181,
+      "var_95_daily": 0.025221,
+      "es_95_daily": 0.039946,
+      "beta": 1.295897,
+      "treynor": 0.13822,
+      "jensen_alpha": 0.072382,
+      "capm_required_return": 0.146948
     },
     "^NSEI": {
-      "cagr": 0.131582,
-      "mean_return": 0.136749,
-      "volatility": 0.161322,
-      "sharpe": 0.514584,
-      "sortino": 0.709201,
+      "cagr": 0.130852,
+      "mean_return": 0.136101,
+      "volatility": 0.161306,
+      "sharpe": 0.510617,
+      "sortino": 0.70369,
       "max_drawdown": -0.38299,
-      "skewness": -0.984762,
-      "excess_kurtosis": 18.044685,
-      "var_95_daily": 0.01426,
-      "es_95_daily": 0.023293,
+      "skewness": -0.984048,
+      "excess_kurtosis": 18.044264,
+      "var_95_daily": 0.014254,
+      "es_95_daily": 0.023227,
       "beta": 1.0,
-      "treynor": 0.083014,
+      "treynor": 0.082366,
       "jensen_alpha": 0.0,
       "capm_required_return": 0.125999
     }
@@ -111,23 +111,23 @@
   "correlation_full_sample": {
     "HINDUNILVR.NS": {
       "HINDUNILVR.NS": 1.0,
-      "SUNPHARMA.NS": 0.1635,
-      "ICICIBANK.NS": 0.237332
+      "SUNPHARMA.NS": 0.16351,
+      "ICICIBANK.NS": 0.237342
     },
     "SUNPHARMA.NS": {
-      "HINDUNILVR.NS": 0.1635,
+      "HINDUNILVR.NS": 0.16351,
       "SUNPHARMA.NS": 1.0,
-      "ICICIBANK.NS": 0.223935
+      "ICICIBANK.NS": 0.223975
     },
     "ICICIBANK.NS": {
-      "HINDUNILVR.NS": 0.237332,
-      "SUNPHARMA.NS": 0.223935,
+      "HINDUNILVR.NS": 0.237342,
+      "SUNPHARMA.NS": 0.223975,
       "ICICIBANK.NS": 1.0
     }
   },
   "correlation_check": {
-    "window_start": "2021-11-12",
-    "window_end": "2026-12-18",
+    "window_start": "2021-11-15",
+    "window_end": "2026-12-21",
     "pairs": {
       "HINDUNILVR.NS / SUNPHARMA.NS": 0.164,
       "HINDUNILVR.NS / ICICIBANK.NS": 0.224,
@@ -140,19 +140,19 @@
   },
   "covariance_annualized": {
     "HINDUNILVR.NS": {
-      "HINDUNILVR.NS": 0.048657,
-      "SUNPHARMA.NS": 0.009799,
-      "ICICIBANK.NS": 0.01558
+      "HINDUNILVR.NS": 0.048639,
+      "SUNPHARMA.NS": 0.009797,
+      "ICICIBANK.NS": 0.015576
     },
     "SUNPHARMA.NS": {
-      "HINDUNILVR.NS": 0.009799,
-      "SUNPHARMA.NS": 0.073829,
-      "ICICIBANK.NS": 0.018108
+      "HINDUNILVR.NS": 0.009797,
+      "SUNPHARMA.NS": 0.073804,
+      "ICICIBANK.NS": 0.018106
     },
     "ICICIBANK.NS": {
-      "HINDUNILVR.NS": 0.01558,
-      "SUNPHARMA.NS": 0.018108,
-      "ICICIBANK.NS": 0.08857
+      "HINDUNILVR.NS": 0.015576,
+      "SUNPHARMA.NS": 0.018106,
+      "ICICIBANK.NS": 0.088544
     }
   }
 }

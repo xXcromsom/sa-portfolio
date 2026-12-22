@@ -14,7 +14,7 @@
       }
     },
     "price_targets": {
-      "current": 2175.3,
+      "current": 2152.5,
       "high": 2750.0,
       "low": 1800.0,
       "mean": 2236.5144,
@@ -113,15 +113,15 @@
       },
       {
         "date": "2023-01-19",
-        "estimate": 10.7,
-        "reported": 10.85,
-        "surprise_pct": 1.47
+        "estimate": 10.39,
+        "reported": 10.99,
+        "surprise_pct": 5.84
       },
       {
         "date": "2022-10-21",
-        "estimate": 9.97,
-        "reported": 11.23,
-        "surprise_pct": 12.66
+        "estimate": 10.3,
+        "reported": 11.45,
+        "surprise_pct": 11.18
       },
       {
         "date": "2022-07-19",
@@ -182,7 +182,7 @@
       }
     },
     "price_targets": {
-      "current": 2160.0,
+      "current": 2150.0,
       "high": 2431.0,
       "low": 1770.0,
       "mean": 2119.0,
@@ -350,7 +350,7 @@
       }
     },
     "price_targets": {
-      "current": 1624.4,
+      "current": 1620.0,
       "high": 2100.0,
       "low": 1650.0,
       "mean": 1796.5366,

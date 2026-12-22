@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "components": {
     "momentum": "Price vs its 125-day average",
     "rsi": "14-day RSI",
@@ -8,61 +8,61 @@
   },
   "stocks": {
     "HINDUNILVR.NS": {
-      "as_of": "2026-12-18",
-      "mood": 62.63333333333333,
+      "as_of": "2026-12-21",
+      "mood": 62.366666666666674,
       "zone": "Greed",
       "components": {
-        "momentum": 85.86666666666667,
-        "rsi": 78.0,
-        "calm": 13.066666666666665,
-        "near_high": 73.6
+        "momentum": 85.33333333333334,
+        "rsi": 77.33333333333333,
+        "calm": 14.133333333333335,
+        "near_high": 72.66666666666667
       },
-      "excess_after_fear": 0.01366413318042116,
-      "excess_after_greed": -0.022248330575797868,
+      "excess_after_fear": 0.013664139476433865,
+      "excess_after_greed": -0.022248361438708453,
       "fear_days": 444,
       "greed_days": 183,
-      "p_nonoverlapping": 0.10892267344397057,
+      "p_nonoverlapping": 0.10892252217802856,
       "n_nonoverlapping": 110
     },
     "SUNPHARMA.NS": {
-      "as_of": "2026-12-18",
-      "mood": 73.0,
-      "zone": "Extreme greed",
+      "as_of": "2026-12-21",
+      "mood": 68.63333333333334,
+      "zone": "Greed",
       "components": {
-        "momentum": 90.0,
-        "rsi": 98.66666666666667,
-        "calm": 3.3333333333333335,
-        "near_high": 100.0
+        "momentum": 88.53333333333333,
+        "rsi": 97.33333333333334,
+        "calm": 3.4666666666666663,
+        "near_high": 85.2
       },
-      "excess_after_fear": 0.011114729149237187,
-      "excess_after_greed": 0.005347256050507052,
+      "excess_after_fear": 0.011114736653194306,
+      "excess_after_greed": 0.005347272197248011,
       "fear_days": 285,
       "greed_days": 512,
-      "p_nonoverlapping": 0.6360404149237842,
+      "p_nonoverlapping": 0.6360418436796691,
       "n_nonoverlapping": 110
     },
     "ICICIBANK.NS": {
-      "as_of": "2026-12-18",
-      "mood": 52.66666666666668,
-      "zone": "Greed",
+      "as_of": "2026-12-21",
+      "mood": 49.1,
+      "zone": "Fear",
       "components": {
-        "momentum": 94.13333333333334,
-        "rsi": 52.53333333333333,
-        "calm": 4.266666666666667,
-        "near_high": 59.73333333333334
+        "momentum": 93.2,
+        "rsi": 45.33333333333333,
+        "calm": 5.066666666666666,
+        "near_high": 52.800000000000004
       },
-      "excess_after_fear": 0.003920928741240513,
-      "excess_after_greed": 0.0016555534340694845,
+      "excess_after_fear": 0.003920925895808985,
+      "excess_after_greed": 0.0016494304257401874,
       "fear_days": 303,
-      "greed_days": 316,
-      "p_nonoverlapping": 0.9102256893201335,
+      "greed_days": 317,
+      "p_nonoverlapping": 0.9102266120617225,
       "n_nonoverlapping": 110
     }
   },
   "vix": {
-    "as_of": "2026-12-18",
-    "level": 13.390000343322754,
-    "one_year_percentile": 0.422,
+    "as_of": "2026-12-21",
+    "level": 13.619999885559082,
+    "one_year_percentile": 0.464,
     "quintiles": [
       {
         "quintile": 1,
@@ -74,23 +74,23 @@
       {
         "quintile": 2,
         "low": 12.449999809265137,
-        "high": 14.130000114440918,
-        "forward": 0.002053813737381355,
-        "days": 537.0
+        "high": 14.119999885559082,
+        "forward": 0.002151264558415463,
+        "days": 534.0
       },
       {
         "quintile": 3,
-        "low": 14.140000343322754,
+        "low": 14.130000114440918,
         "high": 16.010000228881836,
-        "forward": 0.00891634632301033,
-        "days": 522.0
+        "forward": 0.0087780104445549,
+        "days": 525.0
       },
       {
         "quintile": 4,
         "low": 16.020000457763672,
         "high": 19.1299991607666,
-        "forward": 0.005881811319388382,
-        "days": 530.0
+        "forward": 0.005853358785199656,
+        "days": 531.0
       },
       {
         "quintile": 5,
@@ -112,33 +112,33 @@
       "r": 0.18913623617659578,
       "p": 0.031818721378442244
     },
-    "same_day_correlation": -0.5528515573935434
+    "same_day_correlation": -0.5528698118582037
   },
   "vix_error": null,
   "tone": {
     "HINDUNILVR.NS": {
-      "next_r": 0.06680835866398474,
-      "next_p": 0.6312354851609775,
+      "next_r": 0.06680822296856541,
+      "next_p": 0.6312361799459922,
       "next_n": 54,
-      "same_day_r": 0.022323270504263006,
-      "same_day_p": 0.7155075999327812,
-      "same_day_n": 269
+      "same_day_r": 0.02351583203217736,
+      "same_day_p": 0.7004856145890384,
+      "same_day_n": 270
     },
     "SUNPHARMA.NS": {
       "next_r": 0.038583304478050445,
       "next_p": 0.7817823150076634,
       "next_n": 54,
-      "same_day_r": 0.11557700700276806,
-      "same_day_p": 0.058815473091211226,
-      "same_day_n": 268
+      "same_day_r": 0.1097332463317727,
+      "same_day_p": 0.0723661459011412,
+      "same_day_n": 269
     },
     "ICICIBANK.NS": {
       "next_r": -0.07309430102069413,
       "next_p": 0.5993979578936668,
       "next_n": 54,
-      "same_day_r": 0.05617299858284769,
-      "same_day_p": 0.3605644645790457,
-      "same_day_n": 267
+      "same_day_r": 0.05630699360170355,
+      "same_day_p": 0.3585114096708363,
+      "same_day_n": 268
     }
   },
   "market_mood_snapshot": {
