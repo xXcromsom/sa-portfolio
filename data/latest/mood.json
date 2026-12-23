@@ -17,11 +17,11 @@
         "calm": 14.133333333333335,
         "near_high": 72.66666666666667
       },
-      "excess_after_fear": 0.013664139476433865,
-      "excess_after_greed": -0.022248361438708453,
+      "excess_after_fear": 0.013664128675659507,
+      "excess_after_greed": -0.022248341209395422,
       "fear_days": 444,
       "greed_days": 183,
-      "p_nonoverlapping": 0.10892252217802856,
+      "p_nonoverlapping": 0.10892215793450263,
       "n_nonoverlapping": 110
     },
     "SUNPHARMA.NS": {
@@ -34,11 +34,11 @@
         "calm": 3.4666666666666663,
         "near_high": 85.2
       },
-      "excess_after_fear": 0.011114736653194306,
-      "excess_after_greed": 0.005347272197248011,
+      "excess_after_fear": 0.011114738254775974,
+      "excess_after_greed": 0.0053472618703813805,
       "fear_days": 285,
       "greed_days": 512,
-      "p_nonoverlapping": 0.6360418436796691,
+      "p_nonoverlapping": 0.6360415619739395,
       "n_nonoverlapping": 110
     },
     "ICICIBANK.NS": {
@@ -51,11 +51,11 @@
         "calm": 5.066666666666666,
         "near_high": 52.800000000000004
       },
-      "excess_after_fear": 0.003920925895808985,
-      "excess_after_greed": 0.0016494304257401874,
+      "excess_after_fear": 0.003920928731367728,
+      "excess_after_greed": 0.0016494268434557333,
       "fear_days": 303,
       "greed_days": 317,
-      "p_nonoverlapping": 0.9102266120617225,
+      "p_nonoverlapping": 0.9102278907742495,
       "n_nonoverlapping": 110
     }
   },
@@ -120,24 +120,24 @@
       "next_r": 0.06680822296856541,
       "next_p": 0.6312361799459922,
       "next_n": 54,
-      "same_day_r": 0.02351583203217736,
-      "same_day_p": 0.7004856145890384,
+      "same_day_r": 0.02351583203217733,
+      "same_day_p": 0.7004856145890388,
       "same_day_n": 270
     },
     "SUNPHARMA.NS": {
-      "next_r": 0.038583304478050445,
-      "next_p": 0.7817823150076634,
+      "next_r": 0.038583317762619786,
+      "next_p": 0.7817822417207729,
       "next_n": 54,
-      "same_day_r": 0.1097332463317727,
-      "same_day_p": 0.0723661459011412,
+      "same_day_r": 0.1097332144491001,
+      "same_day_p": 0.07236622931316854,
       "same_day_n": 269
     },
     "ICICIBANK.NS": {
       "next_r": -0.07309430102069413,
       "next_p": 0.5993979578936668,
       "next_n": 54,
-      "same_day_r": 0.05630699360170355,
-      "same_day_p": 0.3585114096708363,
+      "same_day_r": 0.05630699360170352,
+      "same_day_p": 0.3585114096708366,
       "same_day_n": 268
     }
   },

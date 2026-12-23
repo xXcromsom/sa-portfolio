@@ -14,7 +14,7 @@
   },
   "data": {
     "source": "Yahoo Finance via yfinance (auto_adjust=True)",
-    "fetched_at_utc": "2026-12-22T19:32:39+00:00",
+    "fetched_at_utc": "2026-12-23T19:14:00+00:00",
     "first_date": "2016-01-04",
     "last_date": "2026-12-21",
     "observations": 2702,
@@ -26,7 +26,8 @@
       "2019-10-27",
       "2020-11-14",
       "2026-01-15",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "demerger_adjustments": [
       {
@@ -48,10 +49,10 @@
       "mean_return": 0.129309,
       "volatility": 0.220542,
       "sharpe": 0.342675,
-      "sortino": 0.522614,
+      "sortino": 0.522615,
       "max_drawdown": -0.36601,
-      "skewness": 0.771926,
-      "excess_kurtosis": 8.262017,
+      "skewness": 0.771924,
+      "excess_kurtosis": 8.26201,
       "var_95_daily": 0.019632,
       "es_95_daily": 0.028584,
       "beta": 0.607708,
@@ -66,8 +67,8 @@
       "sharpe": 0.309542,
       "sortino": 0.449812,
       "max_drawdown": -0.623092,
-      "skewness": 0.044287,
-      "excess_kurtosis": 4.936224,
+      "skewness": 0.044289,
+      "excess_kurtosis": 4.936223,
       "var_95_daily": 0.024837,
       "es_95_daily": 0.037489,
       "beta": 0.647102,
@@ -81,9 +82,9 @@
       "volatility": 0.297563,
       "sharpe": 0.601953,
       "sortino": 0.90583,
-      "max_drawdown": -0.483072,
-      "skewness": 0.258255,
-      "excess_kurtosis": 9.501181,
+      "max_drawdown": -0.483073,
+      "skewness": 0.258256,
+      "excess_kurtosis": 9.501192,
       "var_95_daily": 0.025221,
       "es_95_daily": 0.039946,
       "beta": 1.295897,
@@ -111,16 +112,16 @@
   "correlation_full_sample": {
     "HINDUNILVR.NS": {
       "HINDUNILVR.NS": 1.0,
-      "SUNPHARMA.NS": 0.16351,
-      "ICICIBANK.NS": 0.237342
+      "SUNPHARMA.NS": 0.163509,
+      "ICICIBANK.NS": 0.237341
     },
     "SUNPHARMA.NS": {
-      "HINDUNILVR.NS": 0.16351,
+      "HINDUNILVR.NS": 0.163509,
       "SUNPHARMA.NS": 1.0,
       "ICICIBANK.NS": 0.223975
     },
     "ICICIBANK.NS": {
-      "HINDUNILVR.NS": 0.237342,
+      "HINDUNILVR.NS": 0.237341,
       "SUNPHARMA.NS": 0.223975,
       "ICICIBANK.NS": 1.0
     }

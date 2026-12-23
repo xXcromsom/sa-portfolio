@@ -7,43 +7,43 @@
     "period": "2016-01-05 to 2026-12-21",
     "rows": {
       "HINDUNILVR.NS": {
-        "cagr": 0.11086490658422266,
-        "volatility": 0.22054225919506337,
-        "excess_return": 0.07557424004964693,
-        "excess_over_market": -0.006791465364033994,
-        "sharpe": 0.3426746435149359,
-        "beta": 0.6077083328931479,
-        "treynor": 0.12435939406961365,
-        "jensen_alpha": 0.025519914525130773,
-        "alpha_t": 0.45230752889816256,
-        "information_ratio": 0.12915220482879886,
-        "max_drawdown": -0.36601000228284064
+        "cagr": 0.11086491541212995,
+        "volatility": 0.22054220233504385,
+        "excess_return": 0.07557423586077941,
+        "excess_over_market": -0.006791469552901497,
+        "sharpe": 0.34267471286955026,
+        "beta": 0.6077081882023238,
+        "treynor": 0.12435941678577243,
+        "jensen_alpha": 0.02551992225382504,
+        "alpha_t": 0.4523077289668017,
+        "information_ratio": 0.12915227786768302,
+        "max_drawdown": -0.3660100022828392
       },
       "SUNPHARMA.NS": {
-        "cagr": 0.10618588736914014,
-        "volatility": 0.27166900660006127,
-        "excess_return": 0.08409307188349484,
-        "excess_over_market": 0.0017273664698139201,
-        "sharpe": 0.309542383711414,
-        "beta": 0.6471024507034954,
-        "treynor": 0.12995325823920667,
-        "jensen_alpha": 0.030794022056379752,
-        "alpha_t": 0.40573947890747786,
-        "information_ratio": 0.12275273880053426,
-        "max_drawdown": -0.6230919668128171
+        "cagr": 0.10618588736913992,
+        "volatility": 0.27166900232943336,
+        "excess_return": 0.08409306999170293,
+        "excess_over_market": 0.0017273645780220151,
+        "sharpe": 0.309542381613819,
+        "beta": 0.6471021910109177,
+        "treynor": 0.12995330746806905,
+        "jensen_alpha": 0.030794041554350202,
+        "alpha_t": 0.40573973925021456,
+        "information_ratio": 0.12275281025614267,
+        "max_drawdown": -0.623091825154805
       },
       "ICICIBANK.NS": {
-        "cagr": 0.2075780736348365,
-        "volatility": 0.29756326250179893,
-        "excess_return": 0.17911903404157134,
-        "excess_over_market": 0.09675332862789042,
-        "sharpe": 0.601952783201819,
-        "beta": 1.2958966865007018,
-        "treynor": 0.13822014972909982,
-        "jensen_alpha": 0.07238158931468933,
-        "alpha_t": 1.1985628247365954,
-        "information_ratio": 0.341725186826017,
-        "max_drawdown": -0.48307244414055384
+        "cagr": 0.20757807363483693,
+        "volatility": 0.29756330590982244,
+        "excess_return": 0.1791190463793338,
+        "excess_over_market": 0.09675334096565287,
+        "sharpe": 0.6019527368526293,
+        "beta": 1.295896773865412,
+        "treynor": 0.1382201499314301,
+        "jensen_alpha": 0.07238159445659578,
+        "alpha_t": 1.1985631305416131,
+        "information_ratio": 0.3417251351276876,
+        "max_drawdown": -0.4830725020562985
       },
       "^NSEI": {
         "cagr": 0.1308524103633748,
@@ -59,17 +59,17 @@
         "max_drawdown": -0.3829895258889907
       },
       "P at today's weights": {
-        "cagr": 0.17730066009534906,
-        "volatility": 0.1972549511371265,
-        "excess_return": 0.12899431095326314,
-        "excess_over_market": 0.04662860553958221,
-        "sharpe": 0.6539471390180197,
-        "beta": 0.95944603171159,
-        "treynor": 0.13444665639311215,
-        "jensen_alpha": 0.049968861744981136,
-        "alpha_t": 1.4461162418956188,
-        "information_ratio": 0.40849810638546974,
-        "max_drawdown": -0.3478196406930055
+        "cagr": 0.17730064673143242,
+        "volatility": 0.1972549084325073,
+        "excess_return": 0.12899429089747522,
+        "excess_over_market": 0.046628585483794296,
+        "sharpe": 0.6539471789195648,
+        "beta": 0.9594458195002006,
+        "treynor": 0.13444666522667387,
+        "jensen_alpha": 0.049968859168134025,
+        "alpha_t": 1.446116547519723,
+        "information_ratio": 0.4084981706914893,
+        "max_drawdown": -0.34781962869323313
       }
     }
   },
@@ -78,43 +78,43 @@
     "weights_fitted_on": "2016-01-05 to 2022-12-30",
     "rows": {
       "Forward-looking P": {
-        "cagr": 0.12724569163257926,
-        "volatility": 0.13325353329644496,
-        "excess_return": 0.07491654107150249,
-        "excess_over_market": 0.019416238133054185,
-        "sharpe": 0.56221054120072,
-        "beta": 0.7449673311948484,
-        "treynor": 0.10056352531774021,
-        "jensen_alpha": 0.033570628510941045,
-        "alpha_t": 0.7638560151162539,
-        "information_ratio": 0.3610237003282843,
-        "max_drawdown": -0.16489538731256448
+        "cagr": 0.12724559987379758,
+        "volatility": 0.13325355777193598,
+        "excess_return": 0.07491646287797753,
+        "excess_over_market": 0.019416159939529217,
+        "sharpe": 0.5622098511335613,
+        "beta": 0.7449673666610178,
+        "treynor": 0.10056341556779458,
+        "jensen_alpha": 0.03357054834903294,
+        "alpha_t": 0.7638540562592663,
+        "information_ratio": 0.36102272008473996,
+        "max_drawdown": -0.164895395324556
       },
       "Equal weight": {
-        "cagr": 0.1367052155182491,
-        "volatility": 0.12750333629143226,
-        "excess_return": 0.08253345109348176,
-        "excess_over_market": 0.02703314815503344,
-        "sharpe": 0.6473042470421042,
-        "beta": 0.6802890751238567,
-        "treynor": 0.12132114730558523,
-        "jensen_alpha": 0.04477720133839089,
-        "alpha_t": 1.0183003937451576,
-        "information_ratio": 0.4811166741123882,
-        "max_drawdown": -0.17617406689358772
+        "cagr": 0.13670521695418936,
+        "volatility": 0.12750337200418635,
+        "excess_return": 0.08253345689037687,
+        "excess_over_market": 0.02703315395192854,
+        "sharpe": 0.6473041112016005,
+        "beta": 0.6802891905788081,
+        "treynor": 0.12132113523684716,
+        "jensen_alpha": 0.04477720072750122,
+        "alpha_t": 1.0183002696031134,
+        "information_ratio": 0.48111648612423513,
+        "max_drawdown": -0.17617403059486392
       },
       "History-based P": {
-        "cagr": 0.07889694139579517,
-        "volatility": 0.14133990238970395,
-        "excess_return": 0.03217812130756933,
-        "excess_over_market": -0.023322181630878992,
-        "sharpe": 0.22766480493843455,
-        "beta": 0.6888591565443521,
-        "treynor": 0.04671219218307297,
-        "jensen_alpha": -0.006053770562566216,
-        "alpha_t": -0.11482203314930661,
-        "information_ratio": -0.05482492729611375,
-        "max_drawdown": -0.20374156754047956
+        "cagr": 0.07889686602301693,
+        "volatility": 0.14133997113415012,
+        "excess_return": 0.032178061132416655,
+        "excess_over_market": -0.023322241806031662,
+        "sharpe": 0.2276642684600202,
+        "beta": 0.6888593765506763,
+        "treynor": 0.04671208990947002,
+        "jensen_alpha": -0.00605384294813652,
+        "alpha_t": -0.11482336819819876,
+        "information_ratio": -0.05482555031673466,
+        "max_drawdown": -0.2037416896844343
       },
       "Nifty 50": {
         "cagr": 0.10627480085816132,
@@ -122,8 +122,8 @@
         "excess_return": 0.05550030293844832,
         "excess_over_market": 0.0,
         "sharpe": 0.4329780130361578,
-        "beta": 0.9999999999999996,
-        "treynor": 0.05550030293844835,
+        "beta": 1.0,
+        "treynor": 0.05550030293844832,
         "jensen_alpha": 0.0,
         "alpha_t": 0.0,
         "information_ratio": 0.0,
@@ -132,9 +132,9 @@
     },
     "weights": {
       "Forward-looking P": {
-        "HINDUNILVR.NS": 0.3378845984936032,
-        "SUNPHARMA.NS": 0.18190460733053201,
-        "ICICIBANK.NS": 0.4802107941758649
+        "HINDUNILVR.NS": 0.33788501248852554,
+        "SUNPHARMA.NS": 0.18190454305178153,
+        "ICICIBANK.NS": 0.4802104444596929
       },
       "Equal weight": {
         "HINDUNILVR.NS": 0.3333333333333333,
@@ -142,34 +142,34 @@
         "ICICIBANK.NS": 0.3333333333333333
       },
       "History-based P": {
-        "HINDUNILVR.NS": 0.5541941403622266,
-        "SUNPHARMA.NS": 0.10000000000000003,
-        "ICICIBANK.NS": 0.3458058596377734
+        "HINDUNILVR.NS": 0.5541944873929234,
+        "SUNPHARMA.NS": 0.10000000000000002,
+        "ICICIBANK.NS": 0.3458055126070766
       }
     }
   },
   "forward_view": {
     "alpha": 0.0,
     "treynor": 0.0708,
-    "p_sharpe": 0.34437046397866233,
+    "p_sharpe": 0.3443704623647259,
     "market_sharpe": 0.4389170375309745,
     "note": "With CAPM returns as inputs, every asset has alpha 0 and Treynor = ERP by construction, so these can only be measured on realised returns."
   },
   "by_profile": {
     "Aggressive": {
       "A": 2,
-      "y": 0.8729070220885485,
-      "alpha_on_your_money": 0.02930403736312647
+      "y": 0.8729072069771985,
+      "alpha_on_your_money": 0.029303973596047344
     },
     "Balanced": {
       "A": 4,
-      "y": 0.43645351104427427,
-      "alpha_on_your_money": 0.014652018681563236
+      "y": 0.43645360348859924,
+      "alpha_on_your_money": 0.014651986798023672
     },
     "Conservative": {
       "A": 6,
-      "y": 0.29096900736284953,
-      "alpha_on_your_money": 0.009768012454375492
+      "y": 0.2909690689923995,
+      "alpha_on_your_money": 0.00976799119868245
     }
   }
 }

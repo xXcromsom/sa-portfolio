@@ -23,36 +23,36 @@
     }
   },
   "volatility": {
-    "HINDUNILVR.NS": 0.22054225919506337,
-    "SUNPHARMA.NS": 0.2716690066000612,
-    "ICICIBANK.NS": 0.2975632625017988
+    "HINDUNILVR.NS": 0.22054220233504382,
+    "SUNPHARMA.NS": 0.27166900232943336,
+    "ICICIBANK.NS": 0.29756330590982244
   },
   "views": {
     "history": {
       "expected_returns": {
-        "HINDUNILVR.NS": 0.12930934305807504,
-        "SUNPHARMA.NS": 0.13782817489192292,
-        "ICICIBANK.NS": 0.2328541370499994
+        "HINDUNILVR.NS": 0.1293093388692075,
+        "SUNPHARMA.NS": 0.13782817300013103,
+        "ICICIBANK.NS": 0.2328541493877619
       },
       "tangency": {
         "weights": {
-          "HINDUNILVR.NS": 0.26830880445613825,
-          "SUNPHARMA.NS": 0.18313745914057977,
-          "ICICIBANK.NS": 0.548553736403282
+          "HINDUNILVR.NS": 0.2683092084201222,
+          "SUNPHARMA.NS": 0.18313743987868578,
+          "ICICIBANK.NS": 0.5485533517011921
         },
-        "expected_return": 0.18766934390435006,
-        "volatility": 0.20446561814439734,
-        "sharpe": 0.6478856695153368
+        "expected_return": 0.1876693092039139,
+        "volatility": 0.2044655543878891,
+        "sharpe": 0.6478857018263628
       },
       "min_variance": {
         "weights": {
-          "HINDUNILVR.NS": 0.5057309087685253,
-          "SUNPHARMA.NS": 0.29918476577515146,
-          "ICICIBANK.NS": 0.19508432545632332
+          "HINDUNILVR.NS": 0.505731150983787,
+          "SUNPHARMA.NS": 0.29918477360377776,
+          "ICICIBANK.NS": 0.19508407541243528
         },
-        "expected_return": 0.15205801405539127,
-        "volatility": 0.17483617087481926,
-        "sharpe": 0.5539987153158441
+        "expected_return": 0.15205798795380399,
+        "volatility": 0.17483611697514473,
+        "sharpe": 0.5539987368146239
       },
       "equal_weight": {
         "weights": {
@@ -60,9 +60,9 @@
           "SUNPHARMA.NS": 0.3333333333333333,
           "ICICIBANK.NS": 0.3333333333333333
         },
-        "expected_return": 0.16666388499999912,
-        "volatility": 0.18194717482546877,
-        "sharpe": 0.6126222355852508
+        "expected_return": 0.16666388708570012,
+        "volatility": 0.1819471474966044,
+        "sharpe": 0.6126223390656913
       },
       "market": {
         "expected_return": 0.136100808422109,
@@ -73,7 +73,7 @@
         {
           "return": 0.152058,
           "volatility": 0.174836,
-          "HINDUNILVR.NS": 0.50573,
+          "HINDUNILVR.NS": 0.505731,
           "SUNPHARMA.NS": 0.299185,
           "ICICIBANK.NS": 0.195084
         },
@@ -82,7 +82,7 @@
           "volatility": 0.174865,
           "HINDUNILVR.NS": 0.498562,
           "SUNPHARMA.NS": 0.295682,
-          "ICICIBANK.NS": 0.205757
+          "ICICIBANK.NS": 0.205756
         },
         {
           "return": 0.154208,
@@ -96,7 +96,7 @@
           "volatility": 0.1751,
           "HINDUNILVR.NS": 0.484225,
           "SUNPHARMA.NS": 0.288674,
-          "ICICIBANK.NS": 0.227102
+          "ICICIBANK.NS": 0.227101
         },
         {
           "return": 0.156359,
@@ -108,7 +108,7 @@
         {
           "return": 0.157434,
           "volatility": 0.175567,
-          "HINDUNILVR.NS": 0.469887,
+          "HINDUNILVR.NS": 0.469888,
           "SUNPHARMA.NS": 0.281666,
           "ICICIBANK.NS": 0.248446
         },
@@ -122,7 +122,7 @@
         {
           "return": 0.159585,
           "volatility": 0.176266,
-          "HINDUNILVR.NS": 0.45555,
+          "HINDUNILVR.NS": 0.455551,
           "SUNPHARMA.NS": 0.274658,
           "ICICIBANK.NS": 0.269791
         },
@@ -135,7 +135,7 @@
         },
         {
           "return": 0.161735,
-          "volatility": 0.177194,
+          "volatility": 0.177193,
           "HINDUNILVR.NS": 0.441213,
           "SUNPHARMA.NS": 0.267651,
           "ICICIBANK.NS": 0.291136
@@ -148,7 +148,7 @@
           "ICICIBANK.NS": 0.301809
         },
         {
-          "return": 0.163886,
+          "return": 0.163885,
           "volatility": 0.178346,
           "HINDUNILVR.NS": 0.426876,
           "SUNPHARMA.NS": 0.260643,
@@ -157,9 +157,9 @@
         {
           "return": 0.164961,
           "volatility": 0.179006,
-          "HINDUNILVR.NS": 0.419707,
+          "HINDUNILVR.NS": 0.419708,
           "SUNPHARMA.NS": 0.257139,
-          "ICICIBANK.NS": 0.323154
+          "ICICIBANK.NS": 0.323153
         },
         {
           "return": 0.166036,
@@ -171,7 +171,7 @@
         {
           "return": 0.167111,
           "volatility": 0.180488,
-          "HINDUNILVR.NS": 0.40537,
+          "HINDUNILVR.NS": 0.405371,
           "SUNPHARMA.NS": 0.250131,
           "ICICIBANK.NS": 0.344498
         },
@@ -206,7 +206,7 @@
         {
           "return": 0.172487,
           "volatility": 0.185112,
-          "HINDUNILVR.NS": 0.369527,
+          "HINDUNILVR.NS": 0.369528,
           "SUNPHARMA.NS": 0.232612,
           "ICICIBANK.NS": 0.397861
         },
@@ -220,9 +220,9 @@
         {
           "return": 0.174638,
           "volatility": 0.187312,
-          "HINDUNILVR.NS": 0.35519,
+          "HINDUNILVR.NS": 0.355191,
           "SUNPHARMA.NS": 0.225604,
-          "ICICIBANK.NS": 0.419206
+          "ICICIBANK.NS": 0.419205
         },
         {
           "return": 0.175713,
@@ -249,13 +249,13 @@
           "return": 0.178939,
           "volatility": 0.192279,
           "HINDUNILVR.NS": 0.326516,
-          "SUNPHARMA.NS": 0.211589,
+          "SUNPHARMA.NS": 0.211588,
           "ICICIBANK.NS": 0.461895
         },
         {
           "return": 0.180014,
           "volatility": 0.193633,
-          "HINDUNILVR.NS": 0.319347,
+          "HINDUNILVR.NS": 0.319348,
           "SUNPHARMA.NS": 0.208085,
           "ICICIBANK.NS": 0.472568
         },
@@ -269,7 +269,7 @@
         {
           "return": 0.182164,
           "volatility": 0.196469,
-          "HINDUNILVR.NS": 0.30501,
+          "HINDUNILVR.NS": 0.305011,
           "SUNPHARMA.NS": 0.201077,
           "ICICIBANK.NS": 0.493913
         },
@@ -304,8 +304,8 @@
         {
           "return": 0.187541,
           "volatility": 0.204267,
-          "HINDUNILVR.NS": 0.269167,
-          "SUNPHARMA.NS": 0.183558,
+          "HINDUNILVR.NS": 0.269168,
+          "SUNPHARMA.NS": 0.183557,
           "ICICIBANK.NS": 0.547275
         },
         {
@@ -318,7 +318,7 @@
         {
           "return": 0.189691,
           "volatility": 0.20765,
-          "HINDUNILVR.NS": 0.25483,
+          "HINDUNILVR.NS": 0.254831,
           "SUNPHARMA.NS": 0.17655,
           "ICICIBANK.NS": 0.56862
         },
@@ -354,29 +354,29 @@
     },
     "forward": {
       "expected_returns": {
-        "HINDUNILVR.NS": 0.09822474996883487,
-        "SUNPHARMA.NS": 0.10101385350980747,
-        "ICICIBANK.NS": 0.1469484854042497
+        "HINDUNILVR.NS": 0.09822473972472452,
+        "SUNPHARMA.NS": 0.10101383512357298,
+        "ICICIBANK.NS": 0.14694849158967116
       },
       "tangency": {
         "weights": {
-          "HINDUNILVR.NS": 0.30786805076639223,
-          "SUNPHARMA.NS": 0.19201688444525752,
-          "ICICIBANK.NS": 0.5001150647883502
+          "HINDUNILVR.NS": 0.30786838547617995,
+          "SUNPHARMA.NS": 0.19201677832430405,
+          "ICICIBANK.NS": 0.500114836199516
         },
-        "expected_return": 0.12312777904518059,
-        "volatility": 0.1972549511371264,
-        "sharpe": 0.34437046397866233
+        "expected_return": 0.12312776402061419,
+        "volatility": 0.19725490843250726,
+        "sharpe": 0.3443704623647259
       },
       "min_variance": {
         "weights": {
-          "HINDUNILVR.NS": 0.5057309087685253,
-          "SUNPHARMA.NS": 0.29918476577515146,
-          "ICICIBANK.NS": 0.19508432545632332
+          "HINDUNILVR.NS": 0.505731150983787,
+          "SUNPHARMA.NS": 0.29918477360377776,
+          "ICICIBANK.NS": 0.19508407541243528
         },
-        "expected_return": 0.10856444431959367,
-        "volatility": 0.17483617087481926,
-        "sharpe": 0.30523114326155504
+        "expected_return": 0.10856442268338637,
+        "volatility": 0.17483611697514473,
+        "sharpe": 0.3052311136089403
       },
       "equal_weight": {
         "weights": {
@@ -384,9 +384,9 @@
           "SUNPHARMA.NS": 0.3333333333333333,
           "ICICIBANK.NS": 0.3333333333333333
         },
-        "expected_return": 0.11539569629429734,
-        "volatility": 0.18194717482546877,
-        "sharpe": 0.33084710632105446
+        "expected_return": 0.11539568881265622,
+        "volatility": 0.1819471474966044,
+        "sharpe": 0.33084711489516283
       },
       "market": {
         "expected_return": 0.125999,
@@ -397,7 +397,7 @@
         {
           "return": 0.108564,
           "volatility": 0.174836,
-          "HINDUNILVR.NS": 0.50573,
+          "HINDUNILVR.NS": 0.505731,
           "SUNPHARMA.NS": 0.299185,
           "ICICIBANK.NS": 0.195084
         },
@@ -420,12 +420,12 @@
           "volatility": 0.175095,
           "HINDUNILVR.NS": 0.485109,
           "SUNPHARMA.NS": 0.288016,
-          "ICICIBANK.NS": 0.226875
+          "ICICIBANK.NS": 0.226874
         },
         {
           "return": 0.110588,
           "volatility": 0.175296,
-          "HINDUNILVR.NS": 0.478235,
+          "HINDUNILVR.NS": 0.478236,
           "SUNPHARMA.NS": 0.284293,
           "ICICIBANK.NS": 0.237471
         },
@@ -448,12 +448,12 @@
           "volatility": 0.176241,
           "HINDUNILVR.NS": 0.457614,
           "SUNPHARMA.NS": 0.273124,
-          "ICICIBANK.NS": 0.269262
+          "ICICIBANK.NS": 0.269261
         },
         {
           "return": 0.112612,
           "volatility": 0.176669,
-          "HINDUNILVR.NS": 0.45074,
+          "HINDUNILVR.NS": 0.450741,
           "SUNPHARMA.NS": 0.269401,
           "ICICIBANK.NS": 0.279858
         },
@@ -474,7 +474,7 @@
         {
           "return": 0.11413,
           "volatility": 0.178286,
-          "HINDUNILVR.NS": 0.430119,
+          "HINDUNILVR.NS": 0.43012,
           "SUNPHARMA.NS": 0.258232,
           "ICICIBANK.NS": 0.311649
         },
@@ -483,7 +483,7 @@
           "volatility": 0.178934,
           "HINDUNILVR.NS": 0.423246,
           "SUNPHARMA.NS": 0.254509,
-          "ICICIBANK.NS": 0.322246
+          "ICICIBANK.NS": 0.322245
         },
         {
           "return": 0.115142,
@@ -502,16 +502,16 @@
         {
           "return": 0.116153,
           "volatility": 0.181198,
-          "HINDUNILVR.NS": 0.402624,
+          "HINDUNILVR.NS": 0.402625,
           "SUNPHARMA.NS": 0.24334,
           "ICICIBANK.NS": 0.354036
         },
         {
           "return": 0.116659,
-          "volatility": 0.182058,
+          "volatility": 0.182057,
           "HINDUNILVR.NS": 0.395751,
           "SUNPHARMA.NS": 0.239617,
-          "ICICIBANK.NS": 0.364633
+          "ICICIBANK.NS": 0.364632
         },
         {
           "return": 0.117165,
@@ -523,15 +523,15 @@
         {
           "return": 0.117671,
           "volatility": 0.183928,
-          "HINDUNILVR.NS": 0.382003,
-          "SUNPHARMA.NS": 0.232171,
+          "HINDUNILVR.NS": 0.382004,
+          "SUNPHARMA.NS": 0.23217,
           "ICICIBANK.NS": 0.385826
         },
         {
           "return": 0.118177,
           "volatility": 0.184938,
           "HINDUNILVR.NS": 0.37513,
-          "SUNPHARMA.NS": 0.228448,
+          "SUNPHARMA.NS": 0.228447,
           "ICICIBANK.NS": 0.396423
         },
         {
@@ -551,7 +551,7 @@
         {
           "return": 0.119695,
           "volatility": 0.188256,
-          "HINDUNILVR.NS": 0.354508,
+          "HINDUNILVR.NS": 0.354509,
           "SUNPHARMA.NS": 0.217278,
           "ICICIBANK.NS": 0.428213
         },
@@ -572,9 +572,9 @@
         {
           "return": 0.121213,
           "volatility": 0.191989,
-          "HINDUNILVR.NS": 0.333887,
+          "HINDUNILVR.NS": 0.333888,
           "SUNPHARMA.NS": 0.206109,
-          "ICICIBANK.NS": 0.460004
+          "ICICIBANK.NS": 0.460003
         },
         {
           "return": 0.121719,
@@ -600,7 +600,7 @@
         {
           "return": 0.123236,
           "volatility": 0.197571,
-          "HINDUNILVR.NS": 0.306392,
+          "HINDUNILVR.NS": 0.306393,
           "SUNPHARMA.NS": 0.191217,
           "ICICIBANK.NS": 0.502391
         },
@@ -628,7 +628,7 @@
         {
           "return": 0.12526,
           "volatility": 0.203792,
-          "HINDUNILVR.NS": 0.278897,
+          "HINDUNILVR.NS": 0.278898,
           "SUNPHARMA.NS": 0.176325,
           "ICICIBANK.NS": 0.544778
         },
@@ -649,23 +649,23 @@
         {
           "return": 0.126778,
           "volatility": 0.208842,
-          "HINDUNILVR.NS": 0.258276,
-          "SUNPHARMA.NS": 0.165156,
+          "HINDUNILVR.NS": 0.258277,
+          "SUNPHARMA.NS": 0.165155,
           "ICICIBANK.NS": 0.576568
         },
         {
           "return": 0.127284,
           "volatility": 0.210595,
           "HINDUNILVR.NS": 0.251403,
-          "SUNPHARMA.NS": 0.161433,
+          "SUNPHARMA.NS": 0.161432,
           "ICICIBANK.NS": 0.587165
         },
         {
           "return": 0.12779,
           "volatility": 0.21238,
           "HINDUNILVR.NS": 0.244529,
-          "SUNPHARMA.NS": 0.15771,
-          "ICICIBANK.NS": 0.597762
+          "SUNPHARMA.NS": 0.157709,
+          "ICICIBANK.NS": 0.597761
         },
         {
           "return": 0.128296,
@@ -681,49 +681,49 @@
   "profiles": {
     "Aggressive": {
       "risk_aversion": 2,
-      "y_star": 0.8729070220885485,
-      "y": 0.8729070220885485,
-      "expected_return": 0.11449450823043958,
-      "volatility": 0.17218523198933117,
-      "certainty_equivalent": 0.08484675411521979
+      "y_star": 0.8729072069771985,
+      "y": 0.8729072069771985,
+      "expected_return": 0.11449450767464756,
+      "volatility": 0.17218523118236295,
+      "certainty_equivalent": 0.08484675383732378
     },
     "Balanced": {
       "risk_aversion": 4,
-      "y_star": 0.43645351104427427,
-      "y": 0.43645351104427427,
-      "expected_return": 0.08484675411521979,
-      "volatility": 0.08609261599466558,
-      "certainty_equivalent": 0.07002287705760989
+      "y_star": 0.43645360348859924,
+      "y": 0.43645360348859924,
+      "expected_return": 0.08484675383732378,
+      "volatility": 0.08609261559118148,
+      "certainty_equivalent": 0.0700228769186619
     },
     "Conservative": {
       "risk_aversion": 6,
-      "y_star": 0.29096900736284953,
-      "y": 0.29096900736284953,
-      "expected_return": 0.07496416941014653,
-      "volatility": 0.057395077329777056,
-      "certainty_equivalent": 0.06508158470507326
+      "y_star": 0.2909690689923995,
+      "y": 0.2909690689923995,
+      "expected_return": 0.07496416922488251,
+      "volatility": 0.05739507706078765,
+      "certainty_equivalent": 0.06508158461244126
     }
   },
   "certainty_equivalents": {
     "Aggressive": {
-      "Hindustan Unilever": 0.049585861877972356,
-      "Sun Pharma": 0.027209804362743367,
-      "ICICI Bank": 0.05840459021353528,
-      "Optimal risky P": 0.08421826329707047,
+      "Hindustan Unilever": 0.049585876713933115,
+      "Sun Pharma": 0.027209788296903306,
+      "ICICI Bank": 0.058404570565688596,
+      "Optimal risky P": 0.08421826511989737,
       "Nifty 50": 0.09997933883024816
     },
     "Balanced": {
-      "Hindustan Unilever": 0.0009469737871098394,
-      "Sun Pharma": -0.04659424478432074,
-      "ICICI Bank": -0.03013930497717915,
-      "Optimal risky P": 0.04530874754896033,
+      "Hindustan Unilever": 0.0009470137031417081,
+      "Sun Pharma": -0.04659425852976637,
+      "ICICI Bank": -0.030139350458293968,
+      "Optimal risky P": 0.04530876621918055,
       "Nifty 50": 0.07395967766049633
     },
     "Conservative": {
-      "Hindustan Unilever": -0.047691914303752664,
-      "Sun Pharma": -0.12039829393138483,
-      "ICICI Bank": -0.11868320016789358,
-      "Optimal risky P": 0.006399231800850211,
+      "Hindustan Unilever": -0.047691849307649706,
+      "Sun Pharma": -0.12039830535643603,
+      "ICICI Bank": -0.11868327148227653,
+      "Optimal risky P": 0.006399267318463728,
       "Nifty 50": 0.04794001649074449
     }
   },
@@ -732,54 +732,54 @@
     "test": "2023-01-02 to 2026-12-21",
     "History-based P": {
       "weights": {
-        "HINDUNILVR.NS": 0.5541941403622266,
-        "SUNPHARMA.NS": 0.10000000000000003,
-        "ICICIBANK.NS": 0.3458058596377734
+        "HINDUNILVR.NS": 0.5541944873929234,
+        "SUNPHARMA.NS": 0.10000000000000002,
+        "ICICIBANK.NS": 0.3458055126070766
       },
       "portfolio": {
-        "cagr": 0.07889694139579517,
-        "volatility": 0.14133990238970395,
-        "sharpe": 0.22766480493843455,
-        "max_drawdown": -0.20374156754047956,
-        "beta": 0.6888591565443521,
-        "treynor": 0.04671219218307297,
-        "jensen_alpha": -0.006053770562566216
+        "cagr": 0.07889686602301693,
+        "volatility": 0.14133997113415012,
+        "sharpe": 0.2276642684600202,
+        "max_drawdown": -0.2037416896844343,
+        "beta": 0.6888593765506763,
+        "treynor": 0.04671208990947002,
+        "jensen_alpha": -0.00605384294813652
       },
       "market": {
         "cagr": 0.10627480085816132,
         "volatility": 0.1281827281465526,
         "sharpe": 0.4329780130361578,
         "max_drawdown": -0.15322995631656133,
-        "beta": 0.9999999999999996,
-        "treynor": 0.05550030293844835,
-        "jensen_alpha": 2.7321894746634712e-17
+        "beta": 1.0,
+        "treynor": 0.05550030293844832,
+        "jensen_alpha": 0.0
       },
       "start": "2023-01-02",
       "end": "2026-12-21"
     },
     "Forward-looking P": {
       "weights": {
-        "HINDUNILVR.NS": 0.3378845984936032,
-        "SUNPHARMA.NS": 0.18190460733053201,
-        "ICICIBANK.NS": 0.4802107941758649
+        "HINDUNILVR.NS": 0.33788501248852554,
+        "SUNPHARMA.NS": 0.18190454305178153,
+        "ICICIBANK.NS": 0.4802104444596929
       },
       "portfolio": {
-        "cagr": 0.12724569163257926,
-        "volatility": 0.13325353329644496,
-        "sharpe": 0.56221054120072,
-        "max_drawdown": -0.16489538731256448,
-        "beta": 0.7449673311948484,
-        "treynor": 0.10056352531774021,
-        "jensen_alpha": 0.033570628510941045
+        "cagr": 0.12724559987379758,
+        "volatility": 0.13325355777193598,
+        "sharpe": 0.5622098511335613,
+        "max_drawdown": -0.164895395324556,
+        "beta": 0.7449673666610178,
+        "treynor": 0.10056341556779458,
+        "jensen_alpha": 0.03357054834903294
       },
       "market": {
         "cagr": 0.10627480085816132,
         "volatility": 0.1281827281465526,
         "sharpe": 0.4329780130361578,
         "max_drawdown": -0.15322995631656133,
-        "beta": 0.9999999999999996,
-        "treynor": 0.05550030293844835,
-        "jensen_alpha": 2.7321894746634712e-17
+        "beta": 1.0,
+        "treynor": 0.05550030293844832,
+        "jensen_alpha": 0.0
       },
       "start": "2023-01-02",
       "end": "2026-12-21"
@@ -791,22 +791,22 @@
         "ICICIBANK.NS": 0.3333333333333333
       },
       "portfolio": {
-        "cagr": 0.1367052155182491,
-        "volatility": 0.12750333629143226,
-        "sharpe": 0.6473042470421042,
-        "max_drawdown": -0.17617406689358772,
-        "beta": 0.6802890751238567,
-        "treynor": 0.12132114730558523,
-        "jensen_alpha": 0.04477720133839089
+        "cagr": 0.13670521695418936,
+        "volatility": 0.12750337200418635,
+        "sharpe": 0.6473041112016005,
+        "max_drawdown": -0.17617403059486392,
+        "beta": 0.6802891905788081,
+        "treynor": 0.12132113523684716,
+        "jensen_alpha": 0.04477720072750122
       },
       "market": {
         "cagr": 0.10627480085816132,
         "volatility": 0.1281827281465526,
         "sharpe": 0.4329780130361578,
         "max_drawdown": -0.15322995631656133,
-        "beta": 0.9999999999999996,
-        "treynor": 0.05550030293844835,
-        "jensen_alpha": 2.7321894746634712e-17
+        "beta": 1.0,
+        "treynor": 0.05550030293844832,
+        "jensen_alpha": 0.0
       },
       "start": "2023-01-02",
       "end": "2026-12-21"
