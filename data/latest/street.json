@@ -180,21 +180,21 @@
   "must_believe": {
     "betas": {
       "HINDUNILVR.NS": {
-        "full": 0.6087970571952058,
-        "5y": 0.6049558962878613,
-        "3y": 0.5549744959275213,
+        "full": 0.6087967408563554,
+        "5y": 0.6049563068431825,
+        "3y": 0.5549743134447027,
         "1y": 0.854350429113484
       },
       "SUNPHARMA.NS": {
-        "full": 0.6473180087793214,
-        "5y": 0.5526864499546627,
-        "3y": 0.545539777246076,
+        "full": 0.6473184679366448,
+        "5y": 0.5526869961855769,
+        "3y": 0.5455398883370612,
         "1y": 0.5060721060171433
       },
       "ICICIBANK.NS": {
-        "full": 1.295499968243498,
-        "5y": 0.9880325255340305,
-        "3y": 0.9583831871152579,
+        "full": 1.2954995623168661,
+        "5y": 0.9880322586917334,
+        "3y": 0.9583830119911366,
         "1y": 1.0446503593297136
       }
     },
@@ -203,8 +203,8 @@
         "model": "DividendDiscountModel",
         "our_r": 0.09779228,
         "our_value": 1079.1244462035838,
-        "r_5y_beta": 0.09802987745718059,
-        "value_at_5y_beta": 1073.1372201484937,
+        "r_5y_beta": 0.09802990652449732,
+        "value_at_5y_beta": 1073.1364917266912,
         "r_needed_for_price": 0.07891710049776283,
         "r_needed_for_target": 0.07552505412357056
       },
@@ -212,8 +212,8 @@
         "model": "ResidualIncomeModel",
         "our_r": 0.10089332,
         "our_value": 747.6266602208118,
-        "r_5y_beta": 0.09432920065679012,
-        "value_at_5y_beta": 883.3459384329881,
+        "r_5y_beta": 0.09432923932993884,
+        "value_at_5y_beta": 883.3450042587981,
         "r_needed_for_price": 0.07559772037233878,
         "r_needed_for_target": 0.07200127509318272
       },
@@ -221,8 +221,8 @@
         "model": "ResidualIncomeModel",
         "our_r": 0.14672924,
         "our_value": 574.6477515705311,
-        "r_5y_beta": 0.12515170280780935,
-        "value_at_5y_beta": 804.4306121689438,
+        "r_5y_beta": 0.12515168391537473,
+        "value_at_5y_beta": 804.4308779015054,
         "r_needed_for_price": 0.09891948582452229,
         "r_needed_for_target": 0.0907892121164418
       }
@@ -246,17 +246,17 @@
       {
         "step": "Use the 5-year beta",
         "detail": "beta 0.99, so r = 12.52%",
-        "value": 804.4306121689438
+        "value": 804.4308779015054
       },
       {
         "step": "Add the subsidiaries",
         "detail": "Rs 265 a share (Motilal's sum of the parts)",
-        "value": 1069.4306121689438
+        "value": 1069.4308779015055
       },
       {
         "step": "Use the Street's ROE",
         "detail": "17% for five years, then 16%",
-        "value": 1183.3535336908203
+        "value": 1183.3538382369875
       },
       {
         "step": "Price, 3 Nov",
@@ -272,14 +272,14 @@
   },
   "at_5y_beta": {
     "weights": {
-      "HINDUNILVR.NS": 0.40394926986095664,
-      "SUNPHARMA.NS": 0.1921984954112925,
-      "ICICIBANK.NS": 0.40385223472775095
+      "HINDUNILVR.NS": 0.4039495637217939,
+      "SUNPHARMA.NS": 0.19219851391248913,
+      "ICICIBANK.NS": 0.403851922365717
     },
-    "expected_return": 0.10827182272188927,
-    "volatility": 0.18577922545145203,
-    "sharpe": 0.2856768435379138,
-    "y": 0.3844305557358553
+    "expected_return": 0.10827182572649936,
+    "volatility": 0.1857791571401673,
+    "sharpe": 0.2856769647547534,
+    "y": 0.38443086021110384
   },
   "organon": {
     "summary": "Sun Pharma is buying Organon, a women's-health company, for about $11.75bn enterprise value ($14 a share, all cash), funded with about $2-2.5bn of cash and about $9.25-9.75bn of debt. Close expected in Q4 FY27, leverage about 2.3x net debt/EBITDA. Organon CY26 sales about $6.2bn, EBITDA about $1.92bn.",

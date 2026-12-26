@@ -233,10 +233,10 @@
   },
   "event_study": {
     "events": 72,
-    "mean_car_positive_surprise": 0.009675995006034778,
-    "mean_car_negative_surprise": -0.014224029121840516,
-    "slope_car_on_surprise": 0.11016384946115695,
-    "correlation": 0.35401409193493993,
+    "mean_car_positive_surprise": 0.009675975547109571,
+    "mean_car_negative_surprise": -0.014224056282496421,
+    "slope_car_on_surprise": 0.11042989742759408,
+    "correlation": 0.3553308574636219,
     "rows": [
       {
         "date": "2026-10-28",
@@ -249,7 +249,7 @@
         "date": "2026-07-28",
         "car": -0.02179,
         "raw_return": -0.01268,
-        "surprise_pct": -0.72,
+        "surprise_pct": -3.09,
         "ticker": "HINDUNILVR.NS"
       },
       {
@@ -869,28 +869,28 @@
   "sentiment": {
     "headlines": {
       "HINDUNILVR.NS": {
-        "count": 942,
+        "count": 1014,
         "first": "2025-11-05",
-        "last": "2026-12-19",
-        "mean_tone": 0.06669133306567947,
-        "pct_positive": 0.31422505307855625,
-        "pct_negative": 0.24522292993630573
+        "last": "2026-12-25",
+        "mean_tone": 0.06868901637546292,
+        "pct_positive": 0.3165680473372781,
+        "pct_negative": 0.24358974358974358
       },
       "ICICIBANK.NS": {
-        "count": 1706,
+        "count": 1834,
         "first": "2025-11-04",
-        "last": "2026-12-19",
-        "mean_tone": 0.14788719057487618,
-        "pct_positive": 0.3141852286049238,
-        "pct_negative": 0.16354044548651817
+        "last": "2026-12-25",
+        "mean_tone": 0.1493162427992827,
+        "pct_positive": 0.3113413304252999,
+        "pct_negative": 0.16030534351145037
       },
       "SUNPHARMA.NS": {
-        "count": 1268,
+        "count": 1365,
         "first": "2025-11-04",
-        "last": "2026-12-19",
-        "mean_tone": 0.20586905325836374,
-        "pct_positive": 0.3951104100946372,
-        "pct_negative": 0.17034700315457413
+        "last": "2026-12-23",
+        "mean_tone": 0.21044038347319968,
+        "pct_positive": 0.3963369963369963,
+        "pct_negative": 0.16776556776556775
       }
     },
     "calls_mean": {

@@ -14,7 +14,7 @@
   },
   "data": {
     "source": "Yahoo Finance via yfinance (auto_adjust=True)",
-    "fetched_at_utc": "2026-12-25T18:55:16+00:00",
+    "fetched_at_utc": "2026-12-26T10:54:39+00:00",
     "first_date": "2016-01-04",
     "last_date": "2026-12-24",
     "observations": 2705,
@@ -49,8 +49,8 @@
       "sharpe": 0.332184,
       "sortino": 0.506128,
       "max_drawdown": -0.36601,
-      "skewness": 0.768266,
-      "excess_kurtosis": 8.230098,
+      "skewness": 0.768264,
+      "excess_kurtosis": 8.230068,
       "var_95_daily": 0.019656,
       "es_95_daily": 0.028654,
       "beta": 0.608797,
@@ -63,10 +63,10 @@
       "mean_return": 0.1364,
       "volatility": 0.271546,
       "sharpe": 0.304425,
-      "sortino": 0.442334,
+      "sortino": 0.442333,
       "max_drawdown": -0.623092,
       "skewness": 0.045173,
-      "excess_kurtosis": 4.94196,
+      "excess_kurtosis": 4.94197,
       "var_95_daily": 0.024833,
       "es_95_daily": 0.037489,
       "beta": 0.647318,
@@ -81,8 +81,8 @@
       "sharpe": 0.602488,
       "sortino": 0.906652,
       "max_drawdown": -0.483073,
-      "skewness": 0.258345,
-      "excess_kurtosis": 9.513437,
+      "skewness": 0.258342,
+      "excess_kurtosis": 9.513432,
       "var_95_daily": 0.025217,
       "es_95_daily": 0.039946,
       "beta": 1.2955,
@@ -116,11 +116,11 @@
     "SUNPHARMA.NS": {
       "HINDUNILVR.NS": 0.163945,
       "SUNPHARMA.NS": 1.0,
-      "ICICIBANK.NS": 0.224007
+      "ICICIBANK.NS": 0.224006
     },
     "ICICIBANK.NS": {
       "HINDUNILVR.NS": 0.237347,
-      "SUNPHARMA.NS": 0.224007,
+      "SUNPHARMA.NS": 0.224006,
       "ICICIBANK.NS": 1.0
     }
   },
